@@ -1,0 +1,43 @@
+
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: training-demo
+  namespace: kubeburst
+  labels:
+    app: kubeburst
+    workload-type: training
+
+spec:
+  completions: 1
+  parallelism: 1
+  backoffLimit: 0
+  activeDeadlineSeconds: 180
+
+  template:
+    metadata:
+      labels:
+        app: kubeburst
+        workload-type: training
+
+    spec:
+      restartPolicy: Never
+
+      containers:
+        - name: worker
+          image: kubeburst-worker:0.1.0
+          imagePullPolicy: Never
+
+          args:
+            - "--type"
+            - "training"
+            - "--duration"
+            - "30"
+
+          resources:
+            requests:
+              cpu: "200m"
+              memory: "64Mi"
+            limits:
+              cpu: "500m"
+              memory: "128Mi"
