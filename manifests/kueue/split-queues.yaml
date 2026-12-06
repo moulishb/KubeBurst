@@ -1,0 +1,65 @@
+
+apiVersion: kueue.x-k8s.io/v1beta2
+kind: ClusterQueue
+metadata:
+  name: kubeburst-inference-cq
+spec:
+  namespaceSelector:
+    matchLabels:
+      kubernetes.io/metadata.name: kubeburst
+
+  queueingStrategy: BestEffortFIFO
+
+  resourceGroups:
+    - coveredResources:
+        - cpu
+        - memory
+      flavors:
+        - name: kubeburst-cpu
+          resources:
+            - name: cpu
+              nominalQuota: "400m"
+            - name: memory
+              nominalQuota: "256Mi"
+
+---
+apiVersion: kueue.x-k8s.io/v1beta2
+kind: ClusterQueue
+metadata:
+  name: kubeburst-training-cq
+spec:
+  namespaceSelector:
+    matchLabels:
+      kubernetes.io/metadata.name: kubeburst
+
+  queueingStrategy: BestEffortFIFO
+
+  resourceGroups:
+    - coveredResources:
+        - cpu
+        - memory
+      flavors:
+        - name: kubeburst-cpu
+          resources:
+            - name: cpu
+              nominalQuota: "600m"
+            - name: memory
+              nominalQuota: "256Mi"
+
+---
+apiVersion: kueue.x-k8s.io/v1beta2
+kind: LocalQueue
+metadata:
+  name: kubeburst-inference
+  namespace: kubeburst
+spec:
+  clusterQueue: kubeburst-inference-cq
+
+---
+apiVersion: kueue.x-k8s.io/v1beta2
+kind: LocalQueue
+metadata:
+  name: kubeburst-training
+  namespace: kubeburst
+spec:
+  clusterQueue: kubeburst-training-cq

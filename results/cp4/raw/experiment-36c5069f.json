@@ -1,0 +1,95 @@
+{
+  "run_id": "36c5069f",
+  "configuration": {
+    "count": 10,
+    "concurrency": 4,
+    "rate": 2.0,
+    "inference_ratio": 0.6,
+    "seed": 42,
+    "mode": "adaptive",
+    "mix": "exact",
+    "dry_run": false,
+    "admission": "split"
+  },
+  "workload_order": [
+    "training",
+    "inference",
+    "inference",
+    "training",
+    "inference",
+    "training",
+    "training",
+    "inference",
+    "inference",
+    "inference"
+  ],
+  "resource_budget": {
+    "cpu_requests_cores": 1.1,
+    "cpu_limits_cores": 3.2,
+    "memory_requests_mib": 448.0,
+    "memory_limits_mib": 896.0
+  },
+  "available_memory_mib": 5114.82421875,
+  "started_at": "2026-12-06T20:49:50.224945+00:00",
+  "finished_at": "2026-12-06T20:49:50.695442+00:00",
+  "accepted": 10,
+  "submission_errors": 0,
+  "unsubmitted_jobs": 0,
+  "peak_api_concurrency": 2,
+  "adaptive_history": [
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 27.928,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 0.1,
+      "next_delay_seconds": 0.1,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 11.464,
+      "previous_window": 1,
+      "next_window": 2,
+      "previous_delay_seconds": 0.1,
+      "next_delay_seconds": 0.05,
+      "decision": "increase"
+    },
+    {
+      "batch_size": 2,
+      "mean_api_latency_ms": 19.149,
+      "previous_window": 2,
+      "next_window": 2,
+      "previous_delay_seconds": 0.05,
+      "next_delay_seconds": 0.05,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 2,
+      "mean_api_latency_ms": 16.4135,
+      "previous_window": 2,
+      "next_window": 2,
+      "previous_delay_seconds": 0.05,
+      "next_delay_seconds": 0.05,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 2,
+      "mean_api_latency_ms": 19.573999999999998,
+      "previous_window": 2,
+      "next_window": 2,
+      "previous_delay_seconds": 0.05,
+      "next_delay_seconds": 0.05,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 2,
+      "mean_api_latency_ms": 25.2125,
+      "previous_window": 2,
+      "next_window": 2,
+      "previous_delay_seconds": 0.05,
+      "next_delay_seconds": 0.05,
+      "decision": "hold"
+    }
+  ]
+}
