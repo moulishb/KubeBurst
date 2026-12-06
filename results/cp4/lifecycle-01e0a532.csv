@@ -1,0 +1,6 @@
+run_id,job_name,workload_type,submission_status,api_latency_ms,job_status,controller_delay_ms,scheduling_delay_ms,container_startup_ms,application_init_ms,worker_duration_ms,completion_delay_ms,end_to_end_ms,cpu_time_seconds,iterations,iterations_per_second,clock_warning,data_warning
+01e0a532,kb-01e0a532-training-000,training,accepted,7.938,Complete,0.0,0.0,1000.0,659.27,30000.5,3000.0,34129.405,15.0001,31991000,1066347.5,False,
+01e0a532,kb-01e0a532-inference-001,inference,accepted,10.905,Complete,0.0,0.0,1000.0,1127.359,3000.4,3000.0,7629.342,0.601,830000,276632.67,False,
+01e0a532,kb-01e0a532-inference-002,inference,accepted,8.552,Complete,0.0,0.0,1000.0,1912.883,3000.2,3000.0,7129.531,0.6005,757000,252320.7,False,
+01e0a532,kb-01e0a532-training-003,training,accepted,6.099,Complete,0.0,0.0,1000.0,429.569,30000.2,3000.0,34629.525,15.0044,32340000,1077994.4,False,
+01e0a532,kb-01e0a532-inference-004,inference,accepted,6.85,Complete,0.0,0.0,1000.0,1815.077,3000.5,3000.0,7129.529,0.599,922000,307281.66,False,

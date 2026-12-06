@@ -1,0 +1,32 @@
+{
+  "run_id": "01e0a532",
+  "configuration": {
+    "count": 5,
+    "concurrency": 4,
+    "rate": 2.0,
+    "inference_ratio": 0.6,
+    "seed": 42,
+    "mode": "steady",
+    "mix": "exact",
+    "dry_run": false
+  },
+  "workload_order": [
+    "training",
+    "inference",
+    "inference",
+    "training",
+    "inference"
+  ],
+  "resource_budget": {
+    "cpu_requests_cores": 0.55,
+    "cpu_limits_cores": 1.6,
+    "memory_requests_mib": 224.0,
+    "memory_limits_mib": 448.0
+  },
+  "available_memory_mib": 5556.66015625,
+  "started_at": "2026-12-06T17:46:50.852814+00:00",
+  "finished_at": "2026-12-06T17:46:52.880582+00:00",
+  "accepted": 5,
+  "submission_errors": 0,
+  "peak_api_concurrency": 1
+}

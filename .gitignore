@@ -3,3 +3,8 @@ __pycache__/
 .venv/
 .env
 .pytest_cache/
+
+results/cp4/raw/jobs-*.json
+results/cp4/raw/pods-*.json
+results/cp4/raw/kb-*.jsonl
+results/cp4/prometheus/

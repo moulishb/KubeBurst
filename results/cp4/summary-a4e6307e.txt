@@ -1,0 +1,65 @@
+
+=== ALL WORKLOADS ===
+Total workloads: 20
+Completed: 20
+api_latency_ms             mean=       26.07 median=       24.37 min=       14.46 max=       38.98 n=20
+controller_delay_ms        mean=      100.00 median=        0.00 min=        0.00 max=     1000.00 n=20
+scheduling_delay_ms        mean=        0.00 median=        0.00 min=        0.00 max=        0.00 n=20
+container_startup_ms       mean=     2400.00 median=     2000.00 min=     2000.00 max=     3000.00 n=20
+application_init_ms        mean=     2066.07 median=     2147.77 min=     1375.19 max=     3040.46 n=20
+worker_duration_ms         mean=    13814.41 median=     3005.55 min=     3000.00 max=    30046.00 n=20
+completion_delay_ms        mean=     2600.00 median=     3000.00 min=     2000.00 max=     3000.00 n=20
+end_to_end_ms              mean=    21198.61 median=    11414.39 min=    10409.20 max=    36447.26 n=20
+iterations_per_second      mean=   280437.19 median=   171011.64 min=   159942.20 max=   459779.62 n=20
+
+=== INFERENCE ===
+Total workloads: 12
+Completed: 12
+api_latency_ms             mean=       26.29 median=       24.37 min=       18.01 max=       38.98 n=12
+controller_delay_ms        mean=      166.67 median=        0.00 min=        0.00 max=     1000.00 n=12
+scheduling_delay_ms        mean=        0.00 median=        0.00 min=        0.00 max=        0.00 n=12
+container_startup_ms       mean=     2666.67 median=     3000.00 min=     2000.00 max=     3000.00 n=12
+application_init_ms        mean=     2418.14 median=     2340.45 min=     1955.86 max=     3040.46 n=12
+worker_duration_ms         mean=     3006.47 median=     3001.15 min=     3000.00 max=     3057.60 n=12
+completion_delay_ms        mean=     2750.00 median=     3000.00 min=     2000.00 max=     3000.00 n=12
+end_to_end_ms              mean=    11219.26 median=    11365.40 min=    10409.20 max=    11445.34 n=12
+iterations_per_second      mean=   166342.27 median=   167274.86 min=   159942.20 max=   174999.41 n=12
+
+=== TRAINING ===
+Total workloads: 8
+Completed: 8
+api_latency_ms             mean=       25.74 median=       25.36 min=       14.46 max=       38.09 n=8
+controller_delay_ms        mean=        0.00 median=        0.00 min=        0.00 max=        0.00 n=8
+scheduling_delay_ms        mean=        0.00 median=        0.00 min=        0.00 max=        0.00 n=8
+container_startup_ms       mean=     2000.00 median=     2000.00 min=     2000.00 max=     2000.00 n=8
+application_init_ms        mean=     1537.97 median=     1528.89 min=     1375.19 max=     1729.08 n=8
+worker_duration_ms         mean=    30026.31 median=    30037.05 min=    30000.20 max=    30046.00 n=8
+completion_delay_ms        mean=     2375.00 median=     2000.00 min=     2000.00 max=     3000.00 n=8
+end_to_end_ms              mean=    36167.63 median=    36405.47 min=    35425.22 max=    36447.26 n=8
+iterations_per_second      mean=   451579.57 median=   451592.48 min=   443717.23 max=   459779.62 n=8
+
+=== RUN a4e6307e - INFERENCE ===
+Total workloads: 12
+Completed: 12
+api_latency_ms             mean=       26.29 median=       24.37 min=       18.01 max=       38.98 n=12
+controller_delay_ms        mean=      166.67 median=        0.00 min=        0.00 max=     1000.00 n=12
+scheduling_delay_ms        mean=        0.00 median=        0.00 min=        0.00 max=        0.00 n=12
+container_startup_ms       mean=     2666.67 median=     3000.00 min=     2000.00 max=     3000.00 n=12
+application_init_ms        mean=     2418.14 median=     2340.45 min=     1955.86 max=     3040.46 n=12
+worker_duration_ms         mean=     3006.47 median=     3001.15 min=     3000.00 max=     3057.60 n=12
+completion_delay_ms        mean=     2750.00 median=     3000.00 min=     2000.00 max=     3000.00 n=12
+end_to_end_ms              mean=    11219.26 median=    11365.40 min=    10409.20 max=    11445.34 n=12
+iterations_per_second      mean=   166342.27 median=   167274.86 min=   159942.20 max=   174999.41 n=12
+
+=== RUN a4e6307e - TRAINING ===
+Total workloads: 8
+Completed: 8
+api_latency_ms             mean=       25.74 median=       25.36 min=       14.46 max=       38.09 n=8
+controller_delay_ms        mean=        0.00 median=        0.00 min=        0.00 max=        0.00 n=8
+scheduling_delay_ms        mean=        0.00 median=        0.00 min=        0.00 max=        0.00 n=8
+container_startup_ms       mean=     2000.00 median=     2000.00 min=     2000.00 max=     2000.00 n=8
+application_init_ms        mean=     1537.97 median=     1528.89 min=     1375.19 max=     1729.08 n=8
+worker_duration_ms         mean=    30026.31 median=    30037.05 min=    30000.20 max=    30046.00 n=8
+completion_delay_ms        mean=     2375.00 median=     2000.00 min=     2000.00 max=     3000.00 n=8
+end_to_end_ms              mean=    36167.63 median=    36405.47 min=    35425.22 max=    36447.26 n=8
+iterations_per_second      mean=   451579.57 median=   451592.48 min=   443717.23 max=   459779.62 n=8

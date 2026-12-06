@@ -1,0 +1,11 @@
+run_id,job_name,workload_type,submission_status,api_latency_ms,job_status,controller_delay_ms,scheduling_delay_ms,container_startup_ms,application_init_ms,worker_duration_ms,completion_delay_ms,end_to_end_ms,cpu_time_seconds,iterations,iterations_per_second,clock_warning,data_warning
+bd3b1c25,kb-bd3b1c25-training-000,training,accepted,11.877,Complete,0.0,0.0,1000.0,2211.476,30000.7,2000.0,35497.157,15.0099,21916000,730515.72,False,
+bd3b1c25,kb-bd3b1c25-inference-001,inference,accepted,38.074,Complete,0.0,0.0,2000.0,2195.57,3003.2,3000.0,9496.275,0.5989,563000,187467.63,False,
+bd3b1c25,kb-bd3b1c25-inference-002,inference,accepted,28.354,Complete,0.0,0.0,3000.0,1495.89,3000.7,3000.0,9495.432,0.6063,558000,185956.82,False,
+bd3b1c25,kb-bd3b1c25-training-003,training,accepted,32.223,Complete,0.0,0.0,2000.0,1434.057,30055.4,3000.0,36493.814,15.0033,22080000,734642.41,False,
+bd3b1c25,kb-bd3b1c25-inference-004,inference,accepted,12.724,Complete,0.0,0.0,3000.0,1298.765,3000.7,3000.0,9485.108,0.6009,581000,193621.24,False,
+bd3b1c25,kb-bd3b1c25-training-005,training,accepted,18.448,Complete,0.0,0.0,2000.0,1329.574,30060.0,3000.0,36472.272,15.0082,22336000,743046.47,False,
+bd3b1c25,kb-bd3b1c25-training-006,training,accepted,20.567,Complete,0.0,0.0,2000.0,1433.918,30000.2,3000.0,36466.933,15.0065,22011000,733694.89,False,
+bd3b1c25,kb-bd3b1c25-inference-007,inference,accepted,19.804,Complete,0.0,0.0,3000.0,1498.206,3000.6,3000.0,9461.456,0.6079,596000,198626.63,False,
+bd3b1c25,kb-bd3b1c25-inference-008,inference,accepted,19.376,Complete,0.0,0.0,3000.0,1500.721,3000.5,3000.0,9458.025,0.599,568000,189299.71,False,
+bd3b1c25,kb-bd3b1c25-inference-009,inference,accepted,17.54,Complete,0.0,0.0,3000.0,1506.97,3001.3,3000.0,9453.724,0.5935,562000,187252.03,False,

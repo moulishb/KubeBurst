@@ -1,0 +1,11 @@
+run_id,job_name,workload_type,submission_status,api_latency_ms,job_status,controller_delay_ms,scheduling_delay_ms,container_startup_ms,application_init_ms,worker_duration_ms,completion_delay_ms,end_to_end_ms,cpu_time_seconds,iterations,iterations_per_second,clock_warning,data_warning
+24ca4b2c,kb-24ca4b2c-training-000,training,accepted,19.662,Complete,0.0,0.0,1000.0,500.111,30000.4,3000.0,34482.451,15.0033,24707000,823556.73,False,
+24ca4b2c,kb-24ca4b2c-inference-001,inference,accepted,8.277,Complete,0.0,0.0,0.0,1711.587,3000.1,3000.0,6982.323,0.6029,799000,266326.29,False,
+24ca4b2c,kb-24ca4b2c-inference-002,inference,accepted,9.489,Complete,0.0,0.0,1000.0,1214.996,3000.2,3000.0,7482.541,0.6,712000,237319.1,False,
+24ca4b2c,kb-24ca4b2c-training-003,training,accepted,10.233,Complete,0.0,0.0,0.0,837.668,30000.2,2000.0,33982.538,15.0062,24185000,806160.16,False,
+24ca4b2c,kb-24ca4b2c-inference-004,inference,accepted,9.24,Complete,0.0,0.0,1000.0,1412.855,3000.2,3000.0,7482.513,0.6035,666000,221988.01,False,
+24ca4b2c,kb-24ca4b2c-training-005,training,accepted,12.368,Complete,0.0,0.0,0.0,910.576,30000.3,2000.0,33982.574,14.9987,24516000,817193.05,False,
+24ca4b2c,kb-24ca4b2c-training-006,training,accepted,10.384,Complete,0.0,0.0,1000.0,406.587,30000.2,3000.0,34482.472,14.9947,24524000,817461.48,False,
+24ca4b2c,kb-24ca4b2c-inference-007,inference,accepted,9.259,Complete,0.0,0.0,0.0,2110.433,3000.4,3000.0,7982.604,0.5992,585000,194975.57,False,
+24ca4b2c,kb-24ca4b2c-inference-008,inference,accepted,11.396,Complete,0.0,0.0,1000.0,1700.705,3000.8,3000.0,7482.598,0.5979,522000,173955.43,False,
+24ca4b2c,kb-24ca4b2c-inference-009,inference,accepted,9.367,Complete,0.0,0.0,0.0,2202.926,3000.3,3000.0,7982.347,0.6096,531000,176981.22,False,

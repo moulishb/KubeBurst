@@ -1,0 +1,47 @@
+{
+  "run_id": "a089da21",
+  "configuration": {
+    "count": 20,
+    "concurrency": 4,
+    "rate": 2.0,
+    "inference_ratio": 0.6,
+    "seed": 42,
+    "mode": "steady",
+    "mix": "exact",
+    "dry_run": false
+  },
+  "workload_order": [
+    "training",
+    "inference",
+    "training",
+    "inference",
+    "inference",
+    "training",
+    "training",
+    "training",
+    "inference",
+    "training",
+    "training",
+    "inference",
+    "inference",
+    "inference",
+    "inference",
+    "training",
+    "inference",
+    "inference",
+    "inference",
+    "inference"
+  ],
+  "resource_budget": {
+    "cpu_requests_cores": 2.2,
+    "cpu_limits_cores": 6.4,
+    "memory_requests_mib": 896.0,
+    "memory_limits_mib": 1792.0
+  },
+  "available_memory_mib": 5436.76171875,
+  "started_at": "2026-12-06T18:31:47.386545+00:00",
+  "finished_at": "2026-12-06T18:31:56.926322+00:00",
+  "accepted": 20,
+  "submission_errors": 0,
+  "peak_api_concurrency": 1
+}
