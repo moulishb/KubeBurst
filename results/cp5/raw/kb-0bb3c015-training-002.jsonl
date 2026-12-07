@@ -1,0 +1,2 @@
+{"event": "workload_started", "type": "training", "hostname": "kb-0bb3c015-training-002-rhl9v", "timestamp": "2026-12-06T22:16:07.568888+00:00", "target_duration_seconds": 30.0}
+{"event": "workload_completed", "type": "training", "hostname": "kb-0bb3c015-training-002-rhl9v", "pid": 1, "started_at": "2026-12-06T22:16:07.568888+00:00", "finished_at": "2026-12-06T22:16:39.601000+00:00", "wall_time_seconds": 30.0001, "cpu_time_seconds": 14.9947, "iterations": 13101000, "iterations_per_second": 436699.02, "status": "success"}

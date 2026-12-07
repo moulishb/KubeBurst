@@ -1,0 +1,4349 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-inference-001-ce154"
+                },
+                "creationTimestamp": "2026-12-06T22:13:51Z",
+                "generateName": "kb-2dcf40c9-inference-001-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "f0d37eb6-26bf-4d84-959c-9c77e2de89ea",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-inference-001",
+                    "controller-uid": "f0d37eb6-26bf-4d84-959c-9c77e2de89ea",
+                    "job-name": "kb-2dcf40c9-inference-001",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "inference"
+                },
+                "name": "kb-2dcf40c9-inference-001-zd7fp",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-inference-001",
+                        "uid": "f0d37eb6-26bf-4d84-959c-9c77e2de89ea"
+                    }
+                ],
+                "resourceVersion": "112272",
+                "uid": "089eb752-b325-40bd-be9f-9379f21b80f6"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "inference",
+                            "--duration",
+                            "3"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-2pk48",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-2pk48",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:02Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:51Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:00Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:00Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:51Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://74a6fe0bff7f7679dc3918ebb7bd19837934db829282d7feebb0b38877742ca0",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://74a6fe0bff7f7679dc3918ebb7bd19837934db829282d7feebb0b38877742ca0",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:13:59Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:13:54Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-2pk48",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.112",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.112"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:13:51Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-inference-003-50e07"
+                },
+                "creationTimestamp": "2026-12-06T22:13:51Z",
+                "generateName": "kb-2dcf40c9-inference-003-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "356e6feb-c8fa-487a-866e-ea655475d481",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-inference-003",
+                    "controller-uid": "356e6feb-c8fa-487a-866e-ea655475d481",
+                    "job-name": "kb-2dcf40c9-inference-003",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "inference"
+                },
+                "name": "kb-2dcf40c9-inference-003-btn7c",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-inference-003",
+                        "uid": "356e6feb-c8fa-487a-866e-ea655475d481"
+                    }
+                ],
+                "resourceVersion": "112277",
+                "uid": "0d6d14cf-5aa7-41c9-9fa6-196db3ad8dbd"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "inference",
+                            "--duration",
+                            "3"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-xf52w",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-xf52w",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:02Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:51Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:00Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:00Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:51Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://729b4c5027e01d69636ca86fd1ddfc9aa4dabdb9a6e3739861a8ce2851f9ba8d",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://729b4c5027e01d69636ca86fd1ddfc9aa4dabdb9a6e3739861a8ce2851f9ba8d",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:00Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:13:54Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-xf52w",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.115",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.115"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:13:51Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-inference-004-599bd"
+                },
+                "creationTimestamp": "2026-12-06T22:13:51Z",
+                "generateName": "kb-2dcf40c9-inference-004-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "ce6933b8-5c1d-49a3-8423-8681237bff79",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-inference-004",
+                    "controller-uid": "ce6933b8-5c1d-49a3-8423-8681237bff79",
+                    "job-name": "kb-2dcf40c9-inference-004",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "inference"
+                },
+                "name": "kb-2dcf40c9-inference-004-ntskd",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-inference-004",
+                        "uid": "ce6933b8-5c1d-49a3-8423-8681237bff79"
+                    }
+                ],
+                "resourceVersion": "112275",
+                "uid": "127f409c-b703-4ff7-9437-dc01acec8ad3"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "inference",
+                            "--duration",
+                            "3"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-8zb6d",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-8zb6d",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:01Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:51Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:00Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:00Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:51Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://b918378810b1e2d573bd2cf2e8999712c580a9b2ac9ea27068c458e188d4dd46",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://b918378810b1e2d573bd2cf2e8999712c580a9b2ac9ea27068c458e188d4dd46",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:00Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:13:54Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-8zb6d",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.116",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.116"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:13:51Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-inference-008-4a5e3"
+                },
+                "creationTimestamp": "2026-12-06T22:14:30Z",
+                "generateName": "kb-2dcf40c9-inference-008-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "9c329d2e-1f88-41bb-a364-c0fad4b73318",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-inference-008",
+                    "controller-uid": "9c329d2e-1f88-41bb-a364-c0fad4b73318",
+                    "job-name": "kb-2dcf40c9-inference-008",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "inference"
+                },
+                "name": "kb-2dcf40c9-inference-008-k2dxk",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-inference-008",
+                        "uid": "9c329d2e-1f88-41bb-a364-c0fad4b73318"
+                    }
+                ],
+                "resourceVersion": "112739",
+                "uid": "69eaf443-510c-4929-8c65-9ec9c0930047"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "inference",
+                            "--duration",
+                            "3"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-hst5v",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-hst5v",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:39Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:38Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:38Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://af03d74c4abd786d9b715eaa97547bdc35f99966242d7576f4726d407658b6e9",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://af03d74c4abd786d9b715eaa97547bdc35f99966242d7576f4726d407658b6e9",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:37Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:14:32Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-hst5v",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.127",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.127"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:14:30Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-inference-011-4015f"
+                },
+                "creationTimestamp": "2026-12-06T22:14:30Z",
+                "generateName": "kb-2dcf40c9-inference-011-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "ac9bbd2b-9dfa-418a-a4d7-8f9204e970d9",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-inference-011",
+                    "controller-uid": "ac9bbd2b-9dfa-418a-a4d7-8f9204e970d9",
+                    "job-name": "kb-2dcf40c9-inference-011",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "inference"
+                },
+                "name": "kb-2dcf40c9-inference-011-l45xh",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-inference-011",
+                        "uid": "ac9bbd2b-9dfa-418a-a4d7-8f9204e970d9"
+                    }
+                ],
+                "resourceVersion": "112742",
+                "uid": "40533fc6-1c17-4b3d-be6e-4549de85b2be"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "inference",
+                            "--duration",
+                            "3"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-28nm4",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-28nm4",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:39Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:38Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:38Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://39377eea8b712d20068c1d0fc7ccdb2d2df1741253a5fa130940f2140f779e2f",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://39377eea8b712d20068c1d0fc7ccdb2d2df1741253a5fa130940f2140f779e2f",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:37Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:14:32Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-28nm4",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.130",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.130"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:14:30Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-inference-012-cb06d"
+                },
+                "creationTimestamp": "2026-12-06T22:14:04Z",
+                "generateName": "kb-2dcf40c9-inference-012-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "f592a3b6-3930-44b1-bf30-f58783d2af1c",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-inference-012",
+                    "controller-uid": "f592a3b6-3930-44b1-bf30-f58783d2af1c",
+                    "job-name": "kb-2dcf40c9-inference-012",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "inference"
+                },
+                "name": "kb-2dcf40c9-inference-012-zd6wh",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-inference-012",
+                        "uid": "f592a3b6-3930-44b1-bf30-f58783d2af1c"
+                    }
+                ],
+                "resourceVersion": "112439",
+                "uid": "3c43a1d5-fe6a-4321-b1cd-a0b313ecd6b1"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "inference",
+                            "--duration",
+                            "3"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-hfn5v",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-hfn5v",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:15Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:04Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:13Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:13Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:04Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://89898b31851651860cf6e92152f231e22bde72cafd67032c1702b6062a8e562c",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://89898b31851651860cf6e92152f231e22bde72cafd67032c1702b6062a8e562c",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:12Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:14:05Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-hfn5v",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.122",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.122"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:14:04Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-inference-013-90aa9"
+                },
+                "creationTimestamp": "2026-12-06T22:13:52Z",
+                "generateName": "kb-2dcf40c9-inference-013-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "5cf657dc-5d0d-4823-9513-0013f917fc58",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-inference-013",
+                    "controller-uid": "5cf657dc-5d0d-4823-9513-0013f917fc58",
+                    "job-name": "kb-2dcf40c9-inference-013",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "inference"
+                },
+                "name": "kb-2dcf40c9-inference-013-tmpnc",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-inference-013",
+                        "uid": "5cf657dc-5d0d-4823-9513-0013f917fc58"
+                    }
+                ],
+                "resourceVersion": "112281",
+                "uid": "14713e33-cc1e-43da-9bec-89fec0115e50"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "inference",
+                            "--duration",
+                            "3"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-7d89l",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-7d89l",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:02Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:52Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:00Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:00Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:52Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://a02fc45e7e5f589a6f7e64447dad7f096c9cd9e29eb8bddd94ce2d27530c0297",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://a02fc45e7e5f589a6f7e64447dad7f096c9cd9e29eb8bddd94ce2d27530c0297",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:00Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:13:54Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-7d89l",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.119",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.119"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:13:52Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-inference-014-a26b4"
+                },
+                "creationTimestamp": "2026-12-06T22:14:30Z",
+                "generateName": "kb-2dcf40c9-inference-014-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "430b9bec-0225-4330-82e4-cefffabee06d",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-inference-014",
+                    "controller-uid": "430b9bec-0225-4330-82e4-cefffabee06d",
+                    "job-name": "kb-2dcf40c9-inference-014",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "inference"
+                },
+                "name": "kb-2dcf40c9-inference-014-t8656",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-inference-014",
+                        "uid": "430b9bec-0225-4330-82e4-cefffabee06d"
+                    }
+                ],
+                "resourceVersion": "112747",
+                "uid": "d1e23df0-eabb-49d6-b540-45fd2a18261b"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "inference",
+                            "--duration",
+                            "3"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-vr642",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-vr642",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:39Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:38Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:38Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://f3420c79681cd077cb456435c3dd32aaae4c49fa163ae5d57c7c8461b5a22c8d",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://f3420c79681cd077cb456435c3dd32aaae4c49fa163ae5d57c7c8461b5a22c8d",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:37Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:14:32Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-vr642",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.131",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.131"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:14:30Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-inference-016-121b7"
+                },
+                "creationTimestamp": "2026-12-06T22:14:03Z",
+                "generateName": "kb-2dcf40c9-inference-016-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "692313f2-b161-41c8-b231-adf6bee19ed0",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-inference-016",
+                    "controller-uid": "692313f2-b161-41c8-b231-adf6bee19ed0",
+                    "job-name": "kb-2dcf40c9-inference-016",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "inference"
+                },
+                "name": "kb-2dcf40c9-inference-016-wn8jf",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-inference-016",
+                        "uid": "692313f2-b161-41c8-b231-adf6bee19ed0"
+                    }
+                ],
+                "resourceVersion": "112441",
+                "uid": "5c40ba0c-799b-43bb-818c-fff24d10c47f"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "inference",
+                            "--duration",
+                            "3"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-44gkf",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-44gkf",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:15Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:03Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:13Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:13Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:03Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://c4031f0bd898003d4b82d8c1d4cd85aa6f12af6c163d13a926ff97cbfcc4e349",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://c4031f0bd898003d4b82d8c1d4cd85aa6f12af6c163d13a926ff97cbfcc4e349",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:12Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:14:05Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-44gkf",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.120",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.120"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:14:03Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-inference-017-586e1"
+                },
+                "creationTimestamp": "2026-12-06T22:14:04Z",
+                "generateName": "kb-2dcf40c9-inference-017-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "768b20b6-5892-46f0-ac23-d6daa8275f17",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-inference-017",
+                    "controller-uid": "768b20b6-5892-46f0-ac23-d6daa8275f17",
+                    "job-name": "kb-2dcf40c9-inference-017",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "inference"
+                },
+                "name": "kb-2dcf40c9-inference-017-k5hqb",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-inference-017",
+                        "uid": "768b20b6-5892-46f0-ac23-d6daa8275f17"
+                    }
+                ],
+                "resourceVersion": "112447",
+                "uid": "b3e83af1-55ea-49d0-a593-fefbd2a5c767"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "inference",
+                            "--duration",
+                            "3"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-6jrvd",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-6jrvd",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:15Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:04Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:13Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:13Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:04Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://d2aae4c79ffed34f5fe289e26bc58e607e7596bf915ce18ca3355f196baeb6d3",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://d2aae4c79ffed34f5fe289e26bc58e607e7596bf915ce18ca3355f196baeb6d3",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:12Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:14:05Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-6jrvd",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.123",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.123"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:14:04Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-inference-018-627a9"
+                },
+                "creationTimestamp": "2026-12-06T22:14:30Z",
+                "generateName": "kb-2dcf40c9-inference-018-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "aefc978a-696a-482f-8f8c-041703aa54a2",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-inference-018",
+                    "controller-uid": "aefc978a-696a-482f-8f8c-041703aa54a2",
+                    "job-name": "kb-2dcf40c9-inference-018",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "inference"
+                },
+                "name": "kb-2dcf40c9-inference-018-vq92f",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-inference-018",
+                        "uid": "aefc978a-696a-482f-8f8c-041703aa54a2"
+                    }
+                ],
+                "resourceVersion": "112735",
+                "uid": "82906623-8782-4c19-8af9-b2f259e30ad1"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "inference",
+                            "--duration",
+                            "3"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-fnvfp",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-fnvfp",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:39Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:38Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:38Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://a611e824ec527f0713fd9cfe84c5ac0824866b580f8bcc1f9af812b91c7fa126",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://a611e824ec527f0713fd9cfe84c5ac0824866b580f8bcc1f9af812b91c7fa126",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:37Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:14:32Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-fnvfp",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.126",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.126"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:14:30Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-inference-019-9dc5a"
+                },
+                "creationTimestamp": "2026-12-06T22:14:03Z",
+                "generateName": "kb-2dcf40c9-inference-019-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "dc824d92-61f9-48a7-821e-5a5f7bbc8ec3",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-inference-019",
+                    "controller-uid": "dc824d92-61f9-48a7-821e-5a5f7bbc8ec3",
+                    "job-name": "kb-2dcf40c9-inference-019",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "inference"
+                },
+                "name": "kb-2dcf40c9-inference-019-f4z2b",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-inference-019",
+                        "uid": "dc824d92-61f9-48a7-821e-5a5f7bbc8ec3"
+                    }
+                ],
+                "resourceVersion": "112423",
+                "uid": "b9228c9b-0af8-4e87-b6ad-767e10c34925"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "inference",
+                            "--duration",
+                            "3"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            },
+                            "requests": {
+                                "cpu": "50m",
+                                "memory": "32Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-rrrzz",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-rrrzz",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:14Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:04Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:12Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:12Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:04Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://c59ddadee8849ad4f890a033de8e89f7a4d25c9d993376d129c756c481d1d633",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://c59ddadee8849ad4f890a033de8e89f7a4d25c9d993376d129c756c481d1d633",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:12Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:14:05Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-rrrzz",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.121",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.121"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:14:04Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-training-000-a773b"
+                },
+                "creationTimestamp": "2026-12-06T22:13:51Z",
+                "generateName": "kb-2dcf40c9-training-000-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "c98f3262-0448-4ff3-b18a-9ddc22722958",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-training-000",
+                    "controller-uid": "c98f3262-0448-4ff3-b18a-9ddc22722958",
+                    "job-name": "kb-2dcf40c9-training-000",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "training"
+                },
+                "name": "kb-2dcf40c9-training-000-p6zlr",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-training-000",
+                        "uid": "c98f3262-0448-4ff3-b18a-9ddc22722958"
+                    }
+                ],
+                "resourceVersion": "112544",
+                "uid": "e8377f3d-5d4c-40e7-afca-7fad2eda8de5"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "training",
+                            "--duration",
+                            "30"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "500m",
+                                "memory": "128Mi"
+                            },
+                            "requests": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-z9zgp",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-z9zgp",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:28Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:51Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:27Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:27Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:51Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://e3fb1020f8f83218d2f07057681b0295cf448c82341c62e5a8cc2018ddea697d",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://e3fb1020f8f83218d2f07057681b0295cf448c82341c62e5a8cc2018ddea697d",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:26Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:13:53Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-z9zgp",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.114",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.114"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:13:51Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-training-002-49181"
+                },
+                "creationTimestamp": "2026-12-06T22:13:51Z",
+                "generateName": "kb-2dcf40c9-training-002-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "0abe6fa0-c757-44b3-b353-5b539012d15b",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-training-002",
+                    "controller-uid": "0abe6fa0-c757-44b3-b353-5b539012d15b",
+                    "job-name": "kb-2dcf40c9-training-002",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "training"
+                },
+                "name": "kb-2dcf40c9-training-002-n5mnr",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-training-002",
+                        "uid": "0abe6fa0-c757-44b3-b353-5b539012d15b"
+                    }
+                ],
+                "resourceVersion": "112547",
+                "uid": "21e2ae7b-85dd-46f1-a873-994419233244"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "training",
+                            "--duration",
+                            "30"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "500m",
+                                "memory": "128Mi"
+                            },
+                            "requests": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-zshs7",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-zshs7",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:28Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:51Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:27Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:27Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:51Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://f9010ba651607453ed5d58a3814d9d59162edb850a7ee24e9ddc0fd3fc186d20",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://f9010ba651607453ed5d58a3814d9d59162edb850a7ee24e9ddc0fd3fc186d20",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:26Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:13:53Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-zshs7",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.113",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.113"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:13:51Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-training-005-ce55d"
+                },
+                "creationTimestamp": "2026-12-06T22:13:51Z",
+                "generateName": "kb-2dcf40c9-training-005-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "c8b5ada9-e9c2-428b-8d30-73f5ab0ac010",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-training-005",
+                    "controller-uid": "c8b5ada9-e9c2-428b-8d30-73f5ab0ac010",
+                    "job-name": "kb-2dcf40c9-training-005",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "training"
+                },
+                "name": "kb-2dcf40c9-training-005-9ffcr",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-training-005",
+                        "uid": "c8b5ada9-e9c2-428b-8d30-73f5ab0ac010"
+                    }
+                ],
+                "resourceVersion": "112542",
+                "uid": "17643090-e15e-42a9-a119-08f01641a322"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "training",
+                            "--duration",
+                            "30"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "500m",
+                                "memory": "128Mi"
+                            },
+                            "requests": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-v9s4w",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-v9s4w",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:28Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:52Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:27Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:27Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:52Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://ee2a993f9b43dfa3af055ce6e62daa20d4bea6a0c14d5276cde734ae1370ef02",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://ee2a993f9b43dfa3af055ce6e62daa20d4bea6a0c14d5276cde734ae1370ef02",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:26Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:13:53Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-v9s4w",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.117",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.117"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:13:52Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-training-006-921c1"
+                },
+                "creationTimestamp": "2026-12-06T22:13:52Z",
+                "generateName": "kb-2dcf40c9-training-006-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "705f0954-ebb7-4e38-9276-657c3d5ced32",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-training-006",
+                    "controller-uid": "705f0954-ebb7-4e38-9276-657c3d5ced32",
+                    "job-name": "kb-2dcf40c9-training-006",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "training"
+                },
+                "name": "kb-2dcf40c9-training-006-h8nnd",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-training-006",
+                        "uid": "705f0954-ebb7-4e38-9276-657c3d5ced32"
+                    }
+                ],
+                "resourceVersion": "112553",
+                "uid": "f0bc21fe-3c77-4d18-8066-e414980498f1"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "training",
+                            "--duration",
+                            "30"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "500m",
+                                "memory": "128Mi"
+                            },
+                            "requests": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-2vg8x",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-2vg8x",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:28Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:52Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:27Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:27Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:13:52Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://841c32c71e5e3913da0adde1c83bf178994c6c65f3d9c677f9e3f530c7b9edf2",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://841c32c71e5e3913da0adde1c83bf178994c6c65f3d9c677f9e3f530c7b9edf2",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:26Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:13:53Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-2vg8x",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.118",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.118"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:13:52Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-training-007-8d1d8"
+                },
+                "creationTimestamp": "2026-12-06T22:14:30Z",
+                "generateName": "kb-2dcf40c9-training-007-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "60e0e6c7-3fea-4f12-b827-f406373970eb",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-training-007",
+                    "controller-uid": "60e0e6c7-3fea-4f12-b827-f406373970eb",
+                    "job-name": "kb-2dcf40c9-training-007",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "training"
+                },
+                "name": "kb-2dcf40c9-training-007-jd4nj",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-training-007",
+                        "uid": "60e0e6c7-3fea-4f12-b827-f406373970eb"
+                    }
+                ],
+                "resourceVersion": "112841",
+                "uid": "ffd9ae6a-3070-4cc5-8fd2-8746c68bfdd8"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "training",
+                            "--duration",
+                            "30"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "500m",
+                                "memory": "128Mi"
+                            },
+                            "requests": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-f59b5",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-f59b5",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:15:06Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:15:04Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:15:04Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://6b60dae9fb8689812b66e6b75b37848d80049140e795da7562aed0a64df59d9e",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://6b60dae9fb8689812b66e6b75b37848d80049140e795da7562aed0a64df59d9e",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:15:04Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:14:31Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-f59b5",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.129",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.129"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:14:30Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-training-009-e0fc4"
+                },
+                "creationTimestamp": "2026-12-06T22:14:30Z",
+                "generateName": "kb-2dcf40c9-training-009-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "993e069a-524a-43ed-8a3b-68b3bdd95100",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-training-009",
+                    "controller-uid": "993e069a-524a-43ed-8a3b-68b3bdd95100",
+                    "job-name": "kb-2dcf40c9-training-009",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "training"
+                },
+                "name": "kb-2dcf40c9-training-009-kt99m",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-training-009",
+                        "uid": "993e069a-524a-43ed-8a3b-68b3bdd95100"
+                    }
+                ],
+                "resourceVersion": "112845",
+                "uid": "9f15f4ff-0024-4606-9bc9-ebba90ad315a"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "training",
+                            "--duration",
+                            "30"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "500m",
+                                "memory": "128Mi"
+                            },
+                            "requests": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-5lgh5",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-5lgh5",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:15:06Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:15:04Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:15:04Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://17793a7eb2902109cc0da081daa8bb859e1b2d9adfbabc1e4f6c02e1e7d33eed",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://17793a7eb2902109cc0da081daa8bb859e1b2d9adfbabc1e4f6c02e1e7d33eed",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:15:04Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:14:31Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-5lgh5",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.128",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.128"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:14:30Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-training-010-8d9fb"
+                },
+                "creationTimestamp": "2026-12-06T22:14:30Z",
+                "generateName": "kb-2dcf40c9-training-010-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "092ab9d3-535a-4be8-80b8-c004cd0b4e32",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-training-010",
+                    "controller-uid": "092ab9d3-535a-4be8-80b8-c004cd0b4e32",
+                    "job-name": "kb-2dcf40c9-training-010",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "training"
+                },
+                "name": "kb-2dcf40c9-training-010-h2v57",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-training-010",
+                        "uid": "092ab9d3-535a-4be8-80b8-c004cd0b4e32"
+                    }
+                ],
+                "resourceVersion": "112848",
+                "uid": "11c51a85-5772-4cb5-9ede-f5e11c9c39e0"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "training",
+                            "--duration",
+                            "30"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "500m",
+                                "memory": "128Mi"
+                            },
+                            "requests": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-h2pp5",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-h2pp5",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:15:06Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:15:04Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:15:04Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:30Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://da5817ff4219c7332c3ea483b56199954a710ffb2da0a8ae76397dc93ef8e0fd",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://da5817ff4219c7332c3ea483b56199954a710ffb2da0a8ae76397dc93ef8e0fd",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:15:04Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:14:31Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-h2pp5",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.125",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.125"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:14:30Z"
+            }
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Pod",
+            "metadata": {
+                "annotations": {
+                    "kueue.x-k8s.io/workload": "job-kb-2dcf40c9-training-015-8b922"
+                },
+                "creationTimestamp": "2026-12-06T22:14:16Z",
+                "generateName": "kb-2dcf40c9-training-015-",
+                "labels": {
+                    "app": "kubeburst",
+                    "batch.kubernetes.io/controller-uid": "e9b7aa9e-9912-461c-8a91-3b37777c4245",
+                    "batch.kubernetes.io/job-name": "kb-2dcf40c9-training-015",
+                    "controller-uid": "e9b7aa9e-9912-461c-8a91-3b37777c4245",
+                    "job-name": "kb-2dcf40c9-training-015",
+                    "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                    "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                    "kueue.x-k8s.io/podset": "main",
+                    "run-id": "2dcf40c9",
+                    "workload-type": "training"
+                },
+                "name": "kb-2dcf40c9-training-015-mw2bt",
+                "namespace": "kubeburst",
+                "ownerReferences": [
+                    {
+                        "apiVersion": "batch/v1",
+                        "blockOwnerDeletion": true,
+                        "controller": true,
+                        "kind": "Job",
+                        "name": "kb-2dcf40c9-training-015",
+                        "uid": "e9b7aa9e-9912-461c-8a91-3b37777c4245"
+                    }
+                ],
+                "resourceVersion": "112794",
+                "uid": "aa13c008-4fb7-4e7c-bcdd-5efb333c8354"
+            },
+            "spec": {
+                "containers": [
+                    {
+                        "args": [
+                            "--type",
+                            "training",
+                            "--duration",
+                            "30"
+                        ],
+                        "image": "kubeburst-worker:0.1.0",
+                        "imagePullPolicy": "Never",
+                        "name": "worker",
+                        "resources": {
+                            "limits": {
+                                "cpu": "500m",
+                                "memory": "128Mi"
+                            },
+                            "requests": {
+                                "cpu": "200m",
+                                "memory": "64Mi"
+                            }
+                        },
+                        "terminationMessagePath": "/dev/termination-log",
+                        "terminationMessagePolicy": "File",
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-b999k",
+                                "readOnly": true
+                            }
+                        ]
+                    }
+                ],
+                "dnsPolicy": "ClusterFirst",
+                "enableServiceLinks": true,
+                "nodeName": "kubeburst-control-plane",
+                "preemptionPolicy": "PreemptLowerPriority",
+                "priority": 0,
+                "restartPolicy": "Never",
+                "schedulerName": "default-scheduler",
+                "securityContext": {},
+                "serviceAccount": "default",
+                "serviceAccountName": "default",
+                "terminationGracePeriodSeconds": 30,
+                "tolerations": [
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/not-ready",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    },
+                    {
+                        "effect": "NoExecute",
+                        "key": "node.kubernetes.io/unreachable",
+                        "operator": "Exists",
+                        "tolerationSeconds": 300
+                    }
+                ],
+                "volumes": [
+                    {
+                        "name": "kube-api-access-b999k",
+                        "projected": {
+                            "defaultMode": 420,
+                            "sources": [
+                                {
+                                    "serviceAccountToken": {
+                                        "expirationSeconds": 3607,
+                                        "path": "token"
+                                    }
+                                },
+                                {
+                                    "configMap": {
+                                        "items": [
+                                            {
+                                                "key": "ca.crt",
+                                                "path": "ca.crt"
+                                            }
+                                        ],
+                                        "name": "kube-root-ca.crt"
+                                    }
+                                },
+                                {
+                                    "downwardAPI": {
+                                        "items": [
+                                            {
+                                                "fieldRef": {
+                                                    "apiVersion": "v1",
+                                                    "fieldPath": "metadata.namespace"
+                                                },
+                                                "path": "namespace"
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    }
+                ]
+            },
+            "status": {
+                "conditions": [
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:50Z",
+                        "status": "False",
+                        "type": "PodReadyToStartContainers"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:16Z",
+                        "reason": "PodCompleted",
+                        "status": "True",
+                        "type": "Initialized"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:49Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "Ready"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:49Z",
+                        "reason": "PodCompleted",
+                        "status": "False",
+                        "type": "ContainersReady"
+                    },
+                    {
+                        "lastProbeTime": null,
+                        "lastTransitionTime": "2026-12-06T22:14:16Z",
+                        "status": "True",
+                        "type": "PodScheduled"
+                    }
+                ],
+                "containerStatuses": [
+                    {
+                        "containerID": "containerd://cc12ff62b9602b1cc82289901ba5a6fcab1db4ec9e884782299e88adc910462e",
+                        "image": "docker.io/library/kubeburst-worker:0.1.0",
+                        "imageID": "sha256:92bf4b8d8039b52a593271b40e380cee1fcc90515f013e46e0c66f6482b1459e",
+                        "lastState": {},
+                        "name": "worker",
+                        "ready": false,
+                        "restartCount": 0,
+                        "started": false,
+                        "state": {
+                            "terminated": {
+                                "containerID": "containerd://cc12ff62b9602b1cc82289901ba5a6fcab1db4ec9e884782299e88adc910462e",
+                                "exitCode": 0,
+                                "finishedAt": "2026-12-06T22:14:49Z",
+                                "reason": "Completed",
+                                "startedAt": "2026-12-06T22:14:16Z"
+                            }
+                        },
+                        "volumeMounts": [
+                            {
+                                "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount",
+                                "name": "kube-api-access-b999k",
+                                "readOnly": true,
+                                "recursiveReadOnly": "Disabled"
+                            }
+                        ]
+                    }
+                ],
+                "hostIP": "172.22.0.2",
+                "hostIPs": [
+                    {
+                        "ip": "172.22.0.2"
+                    }
+                ],
+                "phase": "Succeeded",
+                "podIP": "10.244.0.124",
+                "podIPs": [
+                    {
+                        "ip": "10.244.0.124"
+                    }
+                ],
+                "qosClass": "Burstable",
+                "startTime": "2026-12-06T22:14:16Z"
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

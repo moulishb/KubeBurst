@@ -1,0 +1,55 @@
+Run ID: 0bb3c015
+Mode: adaptive
+Admission policy: split
+Inference Jobs: 12
+Training Jobs: 8
+Workload order: ['training', 'inference', 'training', 'inference', 'inference', 'training', 'training', 'training', 'inference', 'training', 'training', 'inference', 'inference', 'inference', 'inference', 'training', 'inference', 'inference', 'inference', 'inference']
+Resource budget: {"cpu_requests_cores": 2.2, "cpu_limits_cores": 6.4, "memory_requests_mib": 896.0, "memory_limits_mib": 1792.0}
+Results: /mnt/c/Users/warri/OneDrive/Documents/Kudeburst - kubernetes/results/cp4/raw/submissions-0bb3c015.jsonl
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-training-000", "workload_type": "training", "submitted_at": "2026-12-06T22:16:05.315360+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 0.417, "client_queue_delay_ms": 0.417, "status": "accepted", "uid": "b4b9aa9c-082c-424b-a157-336f61061ad9", "api_latency_ms": 22.46, "request_end_offset_ms": 22.877, "response_at": "2026-12-06T22:16:05.337872+00:00"}
+ADAPTIVE: latency=22.46 window=1->1 delay=0.10s decision=hold
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-inference-001", "workload_type": "inference", "submitted_at": "2026-12-06T22:16:05.443368+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 128.444, "client_queue_delay_ms": 128.444, "status": "accepted", "uid": "3520c624-a892-41a5-a9c5-52f8eb6524ac", "api_latency_ms": 41.266, "request_end_offset_ms": 169.71, "response_at": "2026-12-06T22:16:05.484706+00:00"}
+ADAPTIVE: latency=41.266 window=1->1 delay=0.20s decision=decrease
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-training-002", "workload_type": "training", "submitted_at": "2026-12-06T22:16:05.694960+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 380.036, "client_queue_delay_ms": 380.036, "status": "accepted", "uid": "0596350d-7283-4ab2-88ed-ba94c8fc1930", "api_latency_ms": 15.146, "request_end_offset_ms": 395.181, "response_at": "2026-12-06T22:16:05.710161+00:00"}
+ADAPTIVE: latency=15.146 window=1->1 delay=0.20s decision=hold
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-inference-003", "workload_type": "inference", "submitted_at": "2026-12-06T22:16:05.912703+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 597.784, "client_queue_delay_ms": 597.784, "status": "accepted", "uid": "86f75c7f-291d-4d06-ad19-b4fbe24b3daf", "api_latency_ms": 16.911, "request_end_offset_ms": 614.695, "response_at": "2026-12-06T22:16:05.929678+00:00"}
+ADAPTIVE: latency=16.911 window=1->1 delay=0.20s decision=hold
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-inference-004", "workload_type": "inference", "submitted_at": "2026-12-06T22:16:06.131387+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 816.464, "client_queue_delay_ms": 816.464, "status": "accepted", "uid": "a020dc9d-7463-4369-ae11-333f77f54733", "api_latency_ms": 16.008, "request_end_offset_ms": 832.472, "response_at": "2026-12-06T22:16:06.147461+00:00"}
+ADAPTIVE: latency=16.008 window=1->1 delay=0.20s decision=hold
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-training-005", "workload_type": "training", "submitted_at": "2026-12-06T22:16:06.349104+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 1034.18, "client_queue_delay_ms": 1034.18, "status": "accepted", "uid": "364364c6-c84b-42e2-b3a7-52bd0383f687", "api_latency_ms": 13.662, "request_end_offset_ms": 1047.842, "response_at": "2026-12-06T22:16:06.362823+00:00"}
+ADAPTIVE: latency=13.662 window=1->2 delay=0.15s decision=increase
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-training-006", "workload_type": "training", "submitted_at": "2026-12-06T22:16:06.516007+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 1201.351, "client_queue_delay_ms": 1201.351, "status": "accepted", "uid": "218438ac-590c-4c23-a521-da3602cdd4e4", "api_latency_ms": 21.36, "request_end_offset_ms": 1222.71, "response_at": "2026-12-06T22:16:06.537701+00:00"}
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-training-007", "workload_type": "training", "submitted_at": "2026-12-06T22:16:06.518164+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 1203.244, "client_queue_delay_ms": 1203.244, "status": "accepted", "uid": "6635c485-6665-4ef7-9941-a9906f6bf1cc", "api_latency_ms": 46.865, "request_end_offset_ms": 1250.109, "response_at": "2026-12-06T22:16:06.565103+00:00"}
+ADAPTIVE: latency=34.1125 window=2->1 delay=0.30s decision=decrease
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-inference-008", "workload_type": "inference", "submitted_at": "2026-12-06T22:16:06.868706+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 1553.783, "client_queue_delay_ms": 1553.783, "status": "accepted", "uid": "67657cf7-a2d3-4f24-855b-8e7088fd885e", "api_latency_ms": 23.844, "request_end_offset_ms": 1577.628, "response_at": "2026-12-06T22:16:06.892614+00:00"}
+ADAPTIVE: latency=23.844 window=1->1 delay=0.30s decision=hold
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-training-009", "workload_type": "training", "submitted_at": "2026-12-06T22:16:07.194537+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 1879.61, "client_queue_delay_ms": 1879.61, "status": "accepted", "uid": "99888aaa-914a-4ddf-89d3-bdb320f3d8b1", "api_latency_ms": 22.01, "request_end_offset_ms": 1901.62, "response_at": "2026-12-06T22:16:07.216609+00:00"}
+ADAPTIVE: latency=22.01 window=1->1 delay=0.30s decision=hold
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-training-010", "workload_type": "training", "submitted_at": "2026-12-06T22:16:07.518409+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 2203.488, "client_queue_delay_ms": 2203.488, "status": "accepted", "uid": "6ddcd69a-08ba-4629-8087-35485805257f", "api_latency_ms": 16.986, "request_end_offset_ms": 2220.473, "response_at": "2026-12-06T22:16:07.535458+00:00"}
+ADAPTIVE: latency=16.986 window=1->1 delay=0.30s decision=hold
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-inference-011", "workload_type": "inference", "submitted_at": "2026-12-06T22:16:07.837369+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 2523.945, "client_queue_delay_ms": 2523.945, "status": "accepted", "uid": "3a7b55f8-800a-4e20-93d3-50cafedc5963", "api_latency_ms": 34.683, "request_end_offset_ms": 2558.628, "response_at": "2026-12-06T22:16:07.873616+00:00"}
+ADAPTIVE: latency=34.683 window=1->1 delay=0.60s decision=decrease
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-inference-012", "workload_type": "inference", "submitted_at": "2026-12-06T22:16:08.476304+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 3161.386, "client_queue_delay_ms": 3161.386, "status": "accepted", "uid": "7968d46f-fac7-4674-bc8a-2a2eeed929ff", "api_latency_ms": 29.857, "request_end_offset_ms": 3191.243, "response_at": "2026-12-06T22:16:08.506234+00:00"}
+ADAPTIVE: latency=29.857 window=1->1 delay=0.60s decision=hold
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-inference-013", "workload_type": "inference", "submitted_at": "2026-12-06T22:16:09.109422+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 3794.611, "client_queue_delay_ms": 3794.611, "status": "accepted", "uid": "4fca7acf-9b44-464a-8b1a-997ae174f47b", "api_latency_ms": 50.909, "request_end_offset_ms": 3845.52, "response_at": "2026-12-06T22:16:09.160522+00:00"}
+ADAPTIVE: latency=50.909 window=1->1 delay=1.00s decision=decrease
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-inference-014", "workload_type": "inference", "submitted_at": "2026-12-06T22:16:10.187542+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 4872.621, "client_queue_delay_ms": 4872.621, "status": "accepted", "uid": "eb9ab954-48e8-40ce-a88c-e2a94e372b44", "api_latency_ms": 44.932, "request_end_offset_ms": 4917.553, "response_at": "2026-12-06T22:16:10.232543+00:00"}
+ADAPTIVE: latency=44.932 window=1->1 delay=1.00s decision=decrease
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-training-015", "workload_type": "training", "submitted_at": "2026-12-06T22:16:11.236908+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 5922.065, "client_queue_delay_ms": 5922.065, "status": "accepted", "uid": "2d407f10-581a-49d1-8b07-4c642a1385f1", "api_latency_ms": 30.326, "request_end_offset_ms": 5952.391, "response_at": "2026-12-06T22:16:11.267375+00:00"}
+ADAPTIVE: latency=30.326 window=1->1 delay=1.00s decision=decrease
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-inference-016", "workload_type": "inference", "submitted_at": "2026-12-06T22:16:12.278894+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 6963.974, "client_queue_delay_ms": 6963.974, "status": "accepted", "uid": "0ce14aa5-fcf8-43e9-969d-54c7b6521eec", "api_latency_ms": 28.684, "request_end_offset_ms": 6992.657, "response_at": "2026-12-06T22:16:12.307648+00:00"}
+ADAPTIVE: latency=28.684 window=1->1 delay=1.00s decision=hold
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-inference-017", "workload_type": "inference", "submitted_at": "2026-12-06T22:16:13.310352+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 7995.431, "client_queue_delay_ms": 7995.431, "status": "accepted", "uid": "9404f07c-2539-4c96-a52a-ad867174354d", "api_latency_ms": 17.044, "request_end_offset_ms": 8012.474, "response_at": "2026-12-06T22:16:13.327458+00:00"}
+ADAPTIVE: latency=17.044 window=1->1 delay=1.00s decision=hold
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-inference-018", "workload_type": "inference", "submitted_at": "2026-12-06T22:16:14.329208+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 9014.291, "client_queue_delay_ms": 9014.291, "status": "accepted", "uid": "dda5a64c-ae81-4251-b434-715d32f522a8", "api_latency_ms": 21.127, "request_end_offset_ms": 9035.418, "response_at": "2026-12-06T22:16:14.350394+00:00"}
+ADAPTIVE: latency=21.127 window=1->1 delay=1.00s decision=hold
+{"run_id": "0bb3c015", "job_name": "kb-0bb3c015-inference-019", "workload_type": "inference", "submitted_at": "2026-12-06T22:16:15.352136+00:00", "planned_offset_ms": 0.0, "request_start_offset_ms": 10037.215, "client_queue_delay_ms": 10037.215, "status": "accepted", "uid": "187ce06a-4013-4e8c-94de-295960008349", "api_latency_ms": 22.698, "request_end_offset_ms": 10059.914, "response_at": "2026-12-06T22:16:15.374902+00:00"}
+ADAPTIVE: latency=22.698 window=1->1 delay=1.00s decision=hold
+
+=== SUBMISSION SUMMARY ===
+Accepted: 20/20
+Configured concurrency: 4
+Observed peak API concurrency: 2
+Unsubmitted Jobs: 0
+Adaptive feedback cycles: 19
+Experiment configuration: /mnt/c/Users/warri/OneDrive/Documents/Kudeburst - kubernetes/results/cp4/raw/experiment-0bb3c015.json

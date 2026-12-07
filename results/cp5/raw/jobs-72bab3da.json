@@ -1,0 +1,2409 @@
+{
+    "apiVersion": "v1",
+    "items": [
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "inference"
+                },
+                "name": "kb-72bab3da-inference-001",
+                "namespace": "kubeburst",
+                "resourceVersion": "110738",
+                "uid": "7615c2b6-684b-45fc-b6e5-3f211c7695c1"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 120,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "7615c2b6-684b-45fc-b6e5-3f211c7695c1"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-inference-001-65d5b"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "7615c2b6-684b-45fc-b6e5-3f211c7695c1",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-inference-001",
+                            "controller-uid": "7615c2b6-684b-45fc-b6e5-3f211c7695c1",
+                            "job-name": "kb-72bab3da-inference-001",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "inference"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "inference",
+                                    "--duration",
+                                    "3"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:09:58Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:46Z",
+                        "lastTransitionTime": "2026-12-06T22:09:46Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:58Z",
+                        "lastTransitionTime": "2026-12-06T22:09:58Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:58Z",
+                        "lastTransitionTime": "2026-12-06T22:09:58Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:09:46Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "inference"
+                },
+                "name": "kb-72bab3da-inference-003",
+                "namespace": "kubeburst",
+                "resourceVersion": "110736",
+                "uid": "5612fb67-4b55-43e3-ac2a-741298643118"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 120,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "5612fb67-4b55-43e3-ac2a-741298643118"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-inference-003-187cc"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "5612fb67-4b55-43e3-ac2a-741298643118",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-inference-003",
+                            "controller-uid": "5612fb67-4b55-43e3-ac2a-741298643118",
+                            "job-name": "kb-72bab3da-inference-003",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "inference"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "inference",
+                                    "--duration",
+                                    "3"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:09:58Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:46Z",
+                        "lastTransitionTime": "2026-12-06T22:09:46Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:58Z",
+                        "lastTransitionTime": "2026-12-06T22:09:58Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:58Z",
+                        "lastTransitionTime": "2026-12-06T22:09:58Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:09:46Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "inference"
+                },
+                "name": "kb-72bab3da-inference-004",
+                "namespace": "kubeburst",
+                "resourceVersion": "110732",
+                "uid": "a7e4e783-7252-4dd6-9b30-6364ddce9516"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 120,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "a7e4e783-7252-4dd6-9b30-6364ddce9516"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-inference-004-b3194"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "a7e4e783-7252-4dd6-9b30-6364ddce9516",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-inference-004",
+                            "controller-uid": "a7e4e783-7252-4dd6-9b30-6364ddce9516",
+                            "job-name": "kb-72bab3da-inference-004",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "inference"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "inference",
+                                    "--duration",
+                                    "3"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:09:58Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:47Z",
+                        "lastTransitionTime": "2026-12-06T22:09:47Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:58Z",
+                        "lastTransitionTime": "2026-12-06T22:09:58Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:58Z",
+                        "lastTransitionTime": "2026-12-06T22:09:58Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:09:47Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "inference"
+                },
+                "name": "kb-72bab3da-inference-008",
+                "namespace": "kubeburst",
+                "resourceVersion": "110760",
+                "uid": "551f827e-8b93-4b2f-8cc5-2201ea2b5d8f"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 120,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "551f827e-8b93-4b2f-8cc5-2201ea2b5d8f"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-inference-008-e1b8a"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "551f827e-8b93-4b2f-8cc5-2201ea2b5d8f",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-inference-008",
+                            "controller-uid": "551f827e-8b93-4b2f-8cc5-2201ea2b5d8f",
+                            "job-name": "kb-72bab3da-inference-008",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "inference"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "inference",
+                                    "--duration",
+                                    "3"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:09:59Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:47Z",
+                        "lastTransitionTime": "2026-12-06T22:09:47Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:59Z",
+                        "lastTransitionTime": "2026-12-06T22:09:59Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:59Z",
+                        "lastTransitionTime": "2026-12-06T22:09:59Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:09:47Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "inference"
+                },
+                "name": "kb-72bab3da-inference-011",
+                "namespace": "kubeburst",
+                "resourceVersion": "111170",
+                "uid": "d08fe183-002a-40c3-8d77-c3b6f832bc01"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 120,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "d08fe183-002a-40c3-8d77-c3b6f832bc01"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-inference-011-76b44"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "d08fe183-002a-40c3-8d77-c3b6f832bc01",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-inference-011",
+                            "controller-uid": "d08fe183-002a-40c3-8d77-c3b6f832bc01",
+                            "job-name": "kb-72bab3da-inference-011",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "inference"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "inference",
+                                    "--duration",
+                                    "3"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:10:37Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:27Z",
+                        "lastTransitionTime": "2026-12-06T22:10:27Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:10:27Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "inference"
+                },
+                "name": "kb-72bab3da-inference-012",
+                "namespace": "kubeburst",
+                "resourceVersion": "111179",
+                "uid": "7359af3c-1246-400b-bbf6-bd13586f7a3c"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 120,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "7359af3c-1246-400b-bbf6-bd13586f7a3c"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-inference-012-78cf0"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "7359af3c-1246-400b-bbf6-bd13586f7a3c",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-inference-012",
+                            "controller-uid": "7359af3c-1246-400b-bbf6-bd13586f7a3c",
+                            "job-name": "kb-72bab3da-inference-012",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "inference"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "inference",
+                                    "--duration",
+                                    "3"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:10:37Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:27Z",
+                        "lastTransitionTime": "2026-12-06T22:10:27Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:10:27Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "inference"
+                },
+                "name": "kb-72bab3da-inference-013",
+                "namespace": "kubeburst",
+                "resourceVersion": "111157",
+                "uid": "b8c886b1-3e52-4bfb-9450-b0d7cd222e0e"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 120,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "b8c886b1-3e52-4bfb-9450-b0d7cd222e0e"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-inference-013-8c5d8"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "b8c886b1-3e52-4bfb-9450-b0d7cd222e0e",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-inference-013",
+                            "controller-uid": "b8c886b1-3e52-4bfb-9450-b0d7cd222e0e",
+                            "job-name": "kb-72bab3da-inference-013",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "inference"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "inference",
+                                    "--duration",
+                                    "3"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:10:37Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:27Z",
+                        "lastTransitionTime": "2026-12-06T22:10:27Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:10:27Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "inference"
+                },
+                "name": "kb-72bab3da-inference-014",
+                "namespace": "kubeburst",
+                "resourceVersion": "111196",
+                "uid": "39b9039b-74af-49a3-af99-c4d58fa13d03"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 120,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "39b9039b-74af-49a3-af99-c4d58fa13d03"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-inference-014-56b22"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "39b9039b-74af-49a3-af99-c4d58fa13d03",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-inference-014",
+                            "controller-uid": "39b9039b-74af-49a3-af99-c4d58fa13d03",
+                            "job-name": "kb-72bab3da-inference-014",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "inference"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "inference",
+                                    "--duration",
+                                    "3"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:10:37Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:27Z",
+                        "lastTransitionTime": "2026-12-06T22:10:27Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:10:27Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "inference"
+                },
+                "name": "kb-72bab3da-inference-016",
+                "namespace": "kubeburst",
+                "resourceVersion": "111189",
+                "uid": "bb1caad0-0189-44c6-b45b-81517447af5d"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 120,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "bb1caad0-0189-44c6-b45b-81517447af5d"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-inference-016-d02c9"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "bb1caad0-0189-44c6-b45b-81517447af5d",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-inference-016",
+                            "controller-uid": "bb1caad0-0189-44c6-b45b-81517447af5d",
+                            "job-name": "kb-72bab3da-inference-016",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "inference"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "inference",
+                                    "--duration",
+                                    "3"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:10:37Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:27Z",
+                        "lastTransitionTime": "2026-12-06T22:10:27Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:10:27Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "inference"
+                },
+                "name": "kb-72bab3da-inference-017",
+                "namespace": "kubeburst",
+                "resourceVersion": "111164",
+                "uid": "8521c097-f334-4336-a0ae-16c44db4dfdc"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 120,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "8521c097-f334-4336-a0ae-16c44db4dfdc"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-inference-017-2aa7c"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "8521c097-f334-4336-a0ae-16c44db4dfdc",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-inference-017",
+                            "controller-uid": "8521c097-f334-4336-a0ae-16c44db4dfdc",
+                            "job-name": "kb-72bab3da-inference-017",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "inference"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "inference",
+                                    "--duration",
+                                    "3"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:10:37Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:27Z",
+                        "lastTransitionTime": "2026-12-06T22:10:27Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:10:27Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "inference"
+                },
+                "name": "kb-72bab3da-inference-018",
+                "namespace": "kubeburst",
+                "resourceVersion": "111199",
+                "uid": "f88ffb18-e8e0-43d6-8d64-5f15cb832325"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 120,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "f88ffb18-e8e0-43d6-8d64-5f15cb832325"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-inference-018-972df"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "f88ffb18-e8e0-43d6-8d64-5f15cb832325",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-inference-018",
+                            "controller-uid": "f88ffb18-e8e0-43d6-8d64-5f15cb832325",
+                            "job-name": "kb-72bab3da-inference-018",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "inference"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "inference",
+                                    "--duration",
+                                    "3"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:10:37Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:27Z",
+                        "lastTransitionTime": "2026-12-06T22:10:27Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:10:27Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "inference"
+                },
+                "name": "kb-72bab3da-inference-019",
+                "namespace": "kubeburst",
+                "resourceVersion": "111186",
+                "uid": "99dfbad6-2459-4a55-9349-6b9c5d57bf69"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 120,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "99dfbad6-2459-4a55-9349-6b9c5d57bf69"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-inference-019-92e4b"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "99dfbad6-2459-4a55-9349-6b9c5d57bf69",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-inference-019",
+                            "controller-uid": "99dfbad6-2459-4a55-9349-6b9c5d57bf69",
+                            "job-name": "kb-72bab3da-inference-019",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "inference"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "inference",
+                                    "--duration",
+                                    "3"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "50m",
+                                        "memory": "32Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:10:37Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:27Z",
+                        "lastTransitionTime": "2026-12-06T22:10:27Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:37Z",
+                        "lastTransitionTime": "2026-12-06T22:10:37Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:10:27Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "training"
+                },
+                "name": "kb-72bab3da-training-000",
+                "namespace": "kubeburst",
+                "resourceVersion": "110884",
+                "uid": "7f01850a-2b12-4e76-9af2-3e48931fe2a1"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 180,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "7f01850a-2b12-4e76-9af2-3e48931fe2a1"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-training-000-1cfe2"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "7f01850a-2b12-4e76-9af2-3e48931fe2a1",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-training-000",
+                            "controller-uid": "7f01850a-2b12-4e76-9af2-3e48931fe2a1",
+                            "job-name": "kb-72bab3da-training-000",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "training"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "training",
+                                    "--duration",
+                                    "30"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "500m",
+                                        "memory": "128Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:10:24Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:46Z",
+                        "lastTransitionTime": "2026-12-06T22:09:46Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:24Z",
+                        "lastTransitionTime": "2026-12-06T22:10:24Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:24Z",
+                        "lastTransitionTime": "2026-12-06T22:10:24Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:09:46Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "training"
+                },
+                "name": "kb-72bab3da-training-002",
+                "namespace": "kubeburst",
+                "resourceVersion": "110875",
+                "uid": "4d7837f4-4784-4b66-872a-7cc05cff9652"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 180,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "4d7837f4-4784-4b66-872a-7cc05cff9652"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-training-002-7838c"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "4d7837f4-4784-4b66-872a-7cc05cff9652",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-training-002",
+                            "controller-uid": "4d7837f4-4784-4b66-872a-7cc05cff9652",
+                            "job-name": "kb-72bab3da-training-002",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "training"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "training",
+                                    "--duration",
+                                    "30"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "500m",
+                                        "memory": "128Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:10:24Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:46Z",
+                        "lastTransitionTime": "2026-12-06T22:09:46Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:24Z",
+                        "lastTransitionTime": "2026-12-06T22:10:24Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:24Z",
+                        "lastTransitionTime": "2026-12-06T22:10:24Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:09:46Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "training"
+                },
+                "name": "kb-72bab3da-training-005",
+                "namespace": "kubeburst",
+                "resourceVersion": "110871",
+                "uid": "8016c8b3-7af9-4039-8c86-a18677398b47"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 180,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "8016c8b3-7af9-4039-8c86-a18677398b47"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-training-005-b3427"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "8016c8b3-7af9-4039-8c86-a18677398b47",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-training-005",
+                            "controller-uid": "8016c8b3-7af9-4039-8c86-a18677398b47",
+                            "job-name": "kb-72bab3da-training-005",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "training"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "training",
+                                    "--duration",
+                                    "30"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "500m",
+                                        "memory": "128Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:10:24Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:47Z",
+                        "lastTransitionTime": "2026-12-06T22:09:47Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:24Z",
+                        "lastTransitionTime": "2026-12-06T22:10:24Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:24Z",
+                        "lastTransitionTime": "2026-12-06T22:10:24Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:09:47Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "training"
+                },
+                "name": "kb-72bab3da-training-006",
+                "namespace": "kubeburst",
+                "resourceVersion": "110880",
+                "uid": "5eba666e-b402-4735-85a6-ce1b4a2e446c"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 180,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "5eba666e-b402-4735-85a6-ce1b4a2e446c"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-training-006-ec623"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "5eba666e-b402-4735-85a6-ce1b4a2e446c",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-training-006",
+                            "controller-uid": "5eba666e-b402-4735-85a6-ce1b4a2e446c",
+                            "job-name": "kb-72bab3da-training-006",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "training"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "training",
+                                    "--duration",
+                                    "30"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "500m",
+                                        "memory": "128Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:10:24Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:09:46Z",
+                        "lastTransitionTime": "2026-12-06T22:09:46Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:24Z",
+                        "lastTransitionTime": "2026-12-06T22:10:24Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:24Z",
+                        "lastTransitionTime": "2026-12-06T22:10:24Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:09:46Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "training"
+                },
+                "name": "kb-72bab3da-training-007",
+                "namespace": "kubeburst",
+                "resourceVersion": "111282",
+                "uid": "879455a9-2546-48a0-8866-e34faf780fc3"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 180,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "879455a9-2546-48a0-8866-e34faf780fc3"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-training-007-9c259"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "879455a9-2546-48a0-8866-e34faf780fc3",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-training-007",
+                            "controller-uid": "879455a9-2546-48a0-8866-e34faf780fc3",
+                            "job-name": "kb-72bab3da-training-007",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "training"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "training",
+                                    "--duration",
+                                    "30"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "500m",
+                                        "memory": "128Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:11:04Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:27Z",
+                        "lastTransitionTime": "2026-12-06T22:10:27Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:11:04Z",
+                        "lastTransitionTime": "2026-12-06T22:11:04Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:11:04Z",
+                        "lastTransitionTime": "2026-12-06T22:11:04Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:10:27Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "training"
+                },
+                "name": "kb-72bab3da-training-009",
+                "namespace": "kubeburst",
+                "resourceVersion": "111285",
+                "uid": "0892cede-e554-4adb-b5e9-e54caa0febf0"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 180,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "0892cede-e554-4adb-b5e9-e54caa0febf0"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-training-009-18d5c"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "0892cede-e554-4adb-b5e9-e54caa0febf0",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-training-009",
+                            "controller-uid": "0892cede-e554-4adb-b5e9-e54caa0febf0",
+                            "job-name": "kb-72bab3da-training-009",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "training"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "training",
+                                    "--duration",
+                                    "30"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "500m",
+                                        "memory": "128Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:11:04Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:27Z",
+                        "lastTransitionTime": "2026-12-06T22:10:27Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:11:04Z",
+                        "lastTransitionTime": "2026-12-06T22:11:04Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:11:04Z",
+                        "lastTransitionTime": "2026-12-06T22:11:04Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:10:27Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "training"
+                },
+                "name": "kb-72bab3da-training-010",
+                "namespace": "kubeburst",
+                "resourceVersion": "111319",
+                "uid": "672c7393-8eb2-41e3-bbdf-24bf06037b47"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 180,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "672c7393-8eb2-41e3-bbdf-24bf06037b47"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-training-010-ae6cd"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "672c7393-8eb2-41e3-bbdf-24bf06037b47",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-training-010",
+                            "controller-uid": "672c7393-8eb2-41e3-bbdf-24bf06037b47",
+                            "job-name": "kb-72bab3da-training-010",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "training"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "training",
+                                    "--duration",
+                                    "30"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "500m",
+                                        "memory": "128Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:11:12Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:36Z",
+                        "lastTransitionTime": "2026-12-06T22:10:36Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:11:12Z",
+                        "lastTransitionTime": "2026-12-06T22:11:12Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:11:12Z",
+                        "lastTransitionTime": "2026-12-06T22:11:12Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:10:36Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        },
+        {
+            "apiVersion": "batch/v1",
+            "kind": "Job",
+            "metadata": {
+                "creationTimestamp": "2026-12-06T22:09:46Z",
+                "generation": 2,
+                "labels": {
+                    "admission-policy": "shared",
+                    "app": "kubeburst",
+                    "kueue.x-k8s.io/queue-name": "kubeburst-shared",
+                    "run-id": "72bab3da",
+                    "workload-type": "training"
+                },
+                "name": "kb-72bab3da-training-015",
+                "namespace": "kubeburst",
+                "resourceVersion": "111102",
+                "uid": "d5afd69e-e853-41a9-9dc6-df1fa40312fa"
+            },
+            "spec": {
+                "activeDeadlineSeconds": 180,
+                "backoffLimit": 0,
+                "completionMode": "NonIndexed",
+                "completions": 1,
+                "manualSelector": false,
+                "parallelism": 1,
+                "podReplacementPolicy": "TerminatingOrFailed",
+                "selector": {
+                    "matchLabels": {
+                        "batch.kubernetes.io/controller-uid": "d5afd69e-e853-41a9-9dc6-df1fa40312fa"
+                    }
+                },
+                "suspend": false,
+                "template": {
+                    "metadata": {
+                        "annotations": {
+                            "kueue.x-k8s.io/workload": "job-kb-72bab3da-training-015-68f0c"
+                        },
+                        "creationTimestamp": null,
+                        "labels": {
+                            "app": "kubeburst",
+                            "batch.kubernetes.io/controller-uid": "d5afd69e-e853-41a9-9dc6-df1fa40312fa",
+                            "batch.kubernetes.io/job-name": "kb-72bab3da-training-015",
+                            "controller-uid": "d5afd69e-e853-41a9-9dc6-df1fa40312fa",
+                            "job-name": "kb-72bab3da-training-015",
+                            "kueue.x-k8s.io/cluster-queue-name": "kubeburst-shared-cq",
+                            "kueue.x-k8s.io/local-queue-name": "kubeburst-shared",
+                            "kueue.x-k8s.io/podset": "main",
+                            "run-id": "72bab3da",
+                            "workload-type": "training"
+                        }
+                    },
+                    "spec": {
+                        "containers": [
+                            {
+                                "args": [
+                                    "--type",
+                                    "training",
+                                    "--duration",
+                                    "30"
+                                ],
+                                "image": "kubeburst-worker:0.1.0",
+                                "imagePullPolicy": "Never",
+                                "name": "worker",
+                                "resources": {
+                                    "limits": {
+                                        "cpu": "500m",
+                                        "memory": "128Mi"
+                                    },
+                                    "requests": {
+                                        "cpu": "200m",
+                                        "memory": "64Mi"
+                                    }
+                                },
+                                "terminationMessagePath": "/dev/termination-log",
+                                "terminationMessagePolicy": "File"
+                            }
+                        ],
+                        "dnsPolicy": "ClusterFirst",
+                        "restartPolicy": "Never",
+                        "schedulerName": "default-scheduler",
+                        "securityContext": {},
+                        "terminationGracePeriodSeconds": 30
+                    }
+                }
+            },
+            "status": {
+                "completionTime": "2026-12-06T22:10:35Z",
+                "conditions": [
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:00Z",
+                        "lastTransitionTime": "2026-12-06T22:10:00Z",
+                        "message": "Job resumed",
+                        "reason": "JobResumed",
+                        "status": "False",
+                        "type": "Suspended"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:35Z",
+                        "lastTransitionTime": "2026-12-06T22:10:35Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "SuccessCriteriaMet"
+                    },
+                    {
+                        "lastProbeTime": "2026-12-06T22:10:35Z",
+                        "lastTransitionTime": "2026-12-06T22:10:35Z",
+                        "message": "Reached expected number of succeeded pods",
+                        "reason": "CompletionsReached",
+                        "status": "True",
+                        "type": "Complete"
+                    }
+                ],
+                "ready": 0,
+                "startTime": "2026-12-06T22:10:00Z",
+                "succeeded": 1,
+                "terminating": 0,
+                "uncountedTerminatedPods": {}
+            }
+        }
+    ],
+    "kind": "List",
+    "metadata": {
+        "resourceVersion": ""
+    }
+}

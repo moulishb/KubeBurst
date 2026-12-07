@@ -1,0 +1,50 @@
+{
+  "run_id": "37bf0f4f",
+  "configuration": {
+    "count": 20,
+    "concurrency": 4,
+    "rate": 2.0,
+    "inference_ratio": 0.6,
+    "seed": 42,
+    "mode": "burst",
+    "mix": "exact",
+    "dry_run": false,
+    "admission": "shared"
+  },
+  "workload_order": [
+    "training",
+    "inference",
+    "training",
+    "inference",
+    "inference",
+    "training",
+    "training",
+    "training",
+    "inference",
+    "training",
+    "training",
+    "inference",
+    "inference",
+    "inference",
+    "inference",
+    "training",
+    "inference",
+    "inference",
+    "inference",
+    "inference"
+  ],
+  "resource_budget": {
+    "cpu_requests_cores": 2.2,
+    "cpu_limits_cores": 6.4,
+    "memory_requests_mib": 896.0,
+    "memory_limits_mib": 1792.0
+  },
+  "available_memory_mib": 5055.62109375,
+  "started_at": "2026-12-06T21:55:47.600395+00:00",
+  "finished_at": "2026-12-06T21:55:48.352751+00:00",
+  "accepted": 20,
+  "submission_errors": 0,
+  "unsubmitted_jobs": 0,
+  "peak_api_concurrency": 4,
+  "adaptive_history": []
+}

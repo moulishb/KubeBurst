@@ -1,0 +1,299 @@
+Prometheus connection successful
+Target: kube-apiserver | Health: up
+Target: kube-controller-manager | Health: up
+Target: kube-scheduler | Health: up
+Target: prometheus | Health: up
+
+=== E1 Trial 2 | 088da401 ===
+target_health: 4 series, 84 samples
+api_requests_total: 1 series, 21 samples
+api_request_rate: 1 series, 21 samples
+api_requests_by_verb: 9 series, 189 samples
+job_api_requests: 6 series, 126 samples
+api_error_rate: 1 series, 21 samples
+api_throttling_rate: 1 series, 21 samples
+api_p95_request_latency: 1 series, 21 samples
+api_inflight_requests: 2 series, 42 samples
+scheduler_pending_pods: 4 series, 84 samples
+scheduler_attempts_total: 1 series, 21 samples
+scheduler_attempt_rate: 1 series, 21 samples
+scheduler_p95_latency: 1 series, 21 samples
+scheduler_attempts_by_result: 1 series, 21 samples
+controller_workqueue_depth: 49 series, 1029 samples
+controller_workqueue_adds: 49 series, 1029 samples
+process_memory_bytes: 4 series, 84 samples
+process_cpu_seconds_total: 4 series, 84 samples
+process_cpu_usage: 4 series, 84 samples
+scrape_duration_seconds: 4 series, 84 samples
+Saved: metrics-088da401.json
+
+=== E4 Trial 3 | 0bb3c015 ===
+target_health: 4 series, 140 samples
+api_requests_total: 1 series, 35 samples
+api_request_rate: 1 series, 35 samples
+api_requests_by_verb: 9 series, 315 samples
+job_api_requests: 6 series, 210 samples
+api_error_rate: 1 series, 35 samples
+api_throttling_rate: 1 series, 35 samples
+api_p95_request_latency: 1 series, 35 samples
+api_inflight_requests: 2 series, 70 samples
+scheduler_pending_pods: 4 series, 140 samples
+scheduler_attempts_total: 1 series, 35 samples
+scheduler_attempt_rate: 1 series, 35 samples
+scheduler_p95_latency: 1 series, 35 samples
+scheduler_attempts_by_result: 1 series, 35 samples
+controller_workqueue_depth: 49 series, 1715 samples
+controller_workqueue_adds: 49 series, 1715 samples
+process_memory_bytes: 4 series, 140 samples
+process_cpu_seconds_total: 4 series, 140 samples
+process_cpu_usage: 4 series, 140 samples
+scrape_duration_seconds: 4 series, 140 samples
+Saved: metrics-0bb3c015.json
+
+=== E2 Trial 3 | 2dcf40c9 ===
+target_health: 4 series, 112 samples
+api_requests_total: 1 series, 28 samples
+api_request_rate: 1 series, 28 samples
+api_requests_by_verb: 9 series, 252 samples
+job_api_requests: 6 series, 168 samples
+api_error_rate: 1 series, 28 samples
+api_throttling_rate: 1 series, 28 samples
+api_p95_request_latency: 1 series, 28 samples
+api_inflight_requests: 2 series, 56 samples
+scheduler_pending_pods: 4 series, 112 samples
+scheduler_attempts_total: 1 series, 28 samples
+scheduler_attempt_rate: 1 series, 28 samples
+scheduler_p95_latency: 1 series, 28 samples
+scheduler_attempts_by_result: 1 series, 28 samples
+controller_workqueue_depth: 49 series, 1372 samples
+controller_workqueue_adds: 49 series, 1372 samples
+process_memory_bytes: 4 series, 112 samples
+process_cpu_seconds_total: 4 series, 112 samples
+process_cpu_usage: 4 series, 112 samples
+scrape_duration_seconds: 4 series, 112 samples
+Saved: metrics-2dcf40c9.json
+
+=== E2 Trial 1 | 37bf0f4f ===
+target_health: 0 series, 0 samples
+api_requests_total: 0 series, 0 samples
+api_request_rate: 0 series, 0 samples
+api_requests_by_verb: 0 series, 0 samples
+job_api_requests: 0 series, 0 samples
+api_error_rate: 0 series, 0 samples
+api_throttling_rate: 0 series, 0 samples
+api_p95_request_latency: 0 series, 0 samples
+api_inflight_requests: 0 series, 0 samples
+scheduler_pending_pods: 0 series, 0 samples
+scheduler_attempts_total: 0 series, 0 samples
+scheduler_attempt_rate: 0 series, 0 samples
+scheduler_p95_latency: 0 series, 0 samples
+scheduler_attempts_by_result: 0 series, 0 samples
+controller_workqueue_depth: 0 series, 0 samples
+controller_workqueue_adds: 0 series, 0 samples
+process_memory_bytes: 0 series, 0 samples
+process_cpu_seconds_total: 0 series, 0 samples
+process_cpu_usage: 0 series, 0 samples
+scrape_duration_seconds: 0 series, 0 samples
+Saved: metrics-37bf0f4f.json
+
+=== E4 Trial 1 | 4f96f8ca ===
+target_health: 4 series, 144 samples
+api_requests_total: 1 series, 36 samples
+api_request_rate: 1 series, 36 samples
+api_requests_by_verb: 9 series, 324 samples
+job_api_requests: 6 series, 216 samples
+api_error_rate: 1 series, 36 samples
+api_throttling_rate: 1 series, 36 samples
+api_p95_request_latency: 1 series, 36 samples
+api_inflight_requests: 2 series, 72 samples
+scheduler_pending_pods: 4 series, 144 samples
+scheduler_attempts_total: 1 series, 36 samples
+scheduler_attempt_rate: 1 series, 36 samples
+scheduler_p95_latency: 1 series, 36 samples
+scheduler_attempts_by_result: 1 series, 36 samples
+controller_workqueue_depth: 49 series, 1764 samples
+controller_workqueue_adds: 49 series, 1764 samples
+process_memory_bytes: 4 series, 144 samples
+process_cpu_seconds_total: 4 series, 144 samples
+process_cpu_usage: 4 series, 144 samples
+scrape_duration_seconds: 4 series, 144 samples
+Saved: metrics-4f96f8ca.json
+
+=== E2 Trial 2 | 72bab3da ===
+target_health: 4 series, 120 samples
+api_requests_total: 1 series, 30 samples
+api_request_rate: 1 series, 30 samples
+api_requests_by_verb: 9 series, 270 samples
+job_api_requests: 6 series, 180 samples
+api_error_rate: 1 series, 30 samples
+api_throttling_rate: 1 series, 30 samples
+api_p95_request_latency: 1 series, 30 samples
+api_inflight_requests: 2 series, 60 samples
+scheduler_pending_pods: 4 series, 120 samples
+scheduler_attempts_total: 1 series, 30 samples
+scheduler_attempt_rate: 1 series, 30 samples
+scheduler_p95_latency: 1 series, 30 samples
+scheduler_attempts_by_result: 1 series, 30 samples
+controller_workqueue_depth: 49 series, 1470 samples
+controller_workqueue_adds: 49 series, 1470 samples
+process_memory_bytes: 4 series, 120 samples
+process_cpu_seconds_total: 4 series, 120 samples
+process_cpu_usage: 4 series, 120 samples
+scrape_duration_seconds: 4 series, 120 samples
+Saved: metrics-72bab3da.json
+
+=== E3 Trial 3 | 746f89ad ===
+target_health: 4 series, 140 samples
+api_requests_total: 1 series, 35 samples
+api_request_rate: 1 series, 35 samples
+api_requests_by_verb: 9 series, 315 samples
+job_api_requests: 6 series, 210 samples
+api_error_rate: 1 series, 35 samples
+api_throttling_rate: 1 series, 35 samples
+api_p95_request_latency: 1 series, 35 samples
+api_inflight_requests: 2 series, 70 samples
+scheduler_pending_pods: 4 series, 140 samples
+scheduler_attempts_total: 1 series, 35 samples
+scheduler_attempt_rate: 1 series, 35 samples
+scheduler_p95_latency: 1 series, 35 samples
+scheduler_attempts_by_result: 1 series, 35 samples
+controller_workqueue_depth: 49 series, 1715 samples
+controller_workqueue_adds: 49 series, 1715 samples
+process_memory_bytes: 4 series, 140 samples
+process_cpu_seconds_total: 4 series, 140 samples
+process_cpu_usage: 4 series, 140 samples
+scrape_duration_seconds: 4 series, 140 samples
+Saved: metrics-746f89ad.json
+
+=== E1 Trial 3 | 9a2286ec ===
+target_health: 4 series, 84 samples
+api_requests_total: 1 series, 21 samples
+api_request_rate: 1 series, 21 samples
+api_requests_by_verb: 9 series, 189 samples
+job_api_requests: 6 series, 126 samples
+api_error_rate: 1 series, 21 samples
+api_throttling_rate: 1 series, 21 samples
+api_p95_request_latency: 1 series, 21 samples
+api_inflight_requests: 2 series, 42 samples
+scheduler_pending_pods: 4 series, 84 samples
+scheduler_attempts_total: 1 series, 21 samples
+scheduler_attempt_rate: 1 series, 21 samples
+scheduler_p95_latency: 1 series, 21 samples
+scheduler_attempts_by_result: 1 series, 21 samples
+controller_workqueue_depth: 49 series, 1029 samples
+controller_workqueue_adds: 49 series, 1029 samples
+process_memory_bytes: 4 series, 84 samples
+process_cpu_seconds_total: 4 series, 84 samples
+process_cpu_usage: 4 series, 84 samples
+scrape_duration_seconds: 4 series, 84 samples
+Saved: metrics-9a2286ec.json
+
+=== E4 Trial 2 | 9c3f0fec ===
+target_health: 4 series, 140 samples
+api_requests_total: 1 series, 35 samples
+api_request_rate: 1 series, 35 samples
+api_requests_by_verb: 9 series, 315 samples
+job_api_requests: 6 series, 210 samples
+api_error_rate: 1 series, 35 samples
+api_throttling_rate: 1 series, 35 samples
+api_p95_request_latency: 1 series, 35 samples
+api_inflight_requests: 2 series, 70 samples
+scheduler_pending_pods: 4 series, 140 samples
+scheduler_attempts_total: 1 series, 35 samples
+scheduler_attempt_rate: 1 series, 35 samples
+scheduler_p95_latency: 1 series, 35 samples
+scheduler_attempts_by_result: 1 series, 35 samples
+controller_workqueue_depth: 49 series, 1715 samples
+controller_workqueue_adds: 49 series, 1715 samples
+process_memory_bytes: 4 series, 140 samples
+process_cpu_seconds_total: 4 series, 140 samples
+process_cpu_usage: 4 series, 140 samples
+scrape_duration_seconds: 4 series, 140 samples
+Saved: metrics-9c3f0fec.json
+
+=== E3 Trial 1 | ab2086ec ===
+target_health: 4 series, 33 samples
+api_requests_total: 1 series, 8 samples
+api_request_rate: 1 series, 7 samples
+api_requests_by_verb: 9 series, 72 samples
+job_api_requests: 6 series, 48 samples
+api_error_rate: 1 series, 7 samples
+api_throttling_rate: 1 series, 7 samples
+api_p95_request_latency: 1 series, 7 samples
+api_inflight_requests: 2 series, 16 samples
+scheduler_pending_pods: 4 series, 32 samples
+scheduler_attempts_total: 1 series, 8 samples
+scheduler_attempt_rate: 1 series, 7 samples
+scheduler_p95_latency: 1 series, 7 samples
+scheduler_attempts_by_result: 1 series, 8 samples
+controller_workqueue_depth: 49 series, 441 samples
+controller_workqueue_adds: 49 series, 441 samples
+process_memory_bytes: 4 series, 33 samples
+process_cpu_seconds_total: 4 series, 33 samples
+process_cpu_usage: 4 series, 29 samples
+scrape_duration_seconds: 4 series, 33 samples
+Saved: metrics-ab2086ec.json
+
+=== E3 Trial 2 | af20b9da ===
+target_health: 4 series, 140 samples
+api_requests_total: 1 series, 35 samples
+api_request_rate: 1 series, 35 samples
+api_requests_by_verb: 9 series, 315 samples
+job_api_requests: 6 series, 210 samples
+api_error_rate: 1 series, 35 samples
+api_throttling_rate: 1 series, 35 samples
+api_p95_request_latency: 1 series, 35 samples
+api_inflight_requests: 2 series, 70 samples
+scheduler_pending_pods: 4 series, 140 samples
+scheduler_attempts_total: 1 series, 35 samples
+scheduler_attempt_rate: 1 series, 35 samples
+scheduler_p95_latency: 1 series, 35 samples
+scheduler_attempts_by_result: 1 series, 35 samples
+controller_workqueue_depth: 49 series, 1715 samples
+controller_workqueue_adds: 49 series, 1715 samples
+process_memory_bytes: 4 series, 140 samples
+process_cpu_seconds_total: 4 series, 140 samples
+process_cpu_usage: 4 series, 140 samples
+scrape_duration_seconds: 4 series, 140 samples
+Saved: metrics-af20b9da.json
+
+=== E1 Trial 1 | bce0d9dd ===
+target_health: 0 series, 0 samples
+api_requests_total: 0 series, 0 samples
+api_request_rate: 0 series, 0 samples
+api_requests_by_verb: 0 series, 0 samples
+job_api_requests: 0 series, 0 samples
+api_error_rate: 0 series, 0 samples
+api_throttling_rate: 0 series, 0 samples
+api_p95_request_latency: 0 series, 0 samples
+api_inflight_requests: 0 series, 0 samples
+scheduler_pending_pods: 0 series, 0 samples
+scheduler_attempts_total: 0 series, 0 samples
+scheduler_attempt_rate: 0 series, 0 samples
+scheduler_p95_latency: 0 series, 0 samples
+scheduler_attempts_by_result: 0 series, 0 samples
+controller_workqueue_depth: 0 series, 0 samples
+controller_workqueue_adds: 0 series, 0 samples
+process_memory_bytes: 0 series, 0 samples
+process_cpu_seconds_total: 0 series, 0 samples
+process_cpu_usage: 0 series, 0 samples
+scrape_duration_seconds: 0 series, 0 samples
+Saved: metrics-bce0d9dd.json
+
+=== EXPORT SUMMARY ===
+Experiments processed: 12
+Query errors: 0
+E1 Trial 2 | Run: 088da401 | Empty metrics: [] | Targets: 4
+E4 Trial 3 | Run: 0bb3c015 | Empty metrics: [] | Targets: 4
+E2 Trial 3 | Run: 2dcf40c9 | Empty metrics: [] | Targets: 4
+E2 Trial 1 | Run: 37bf0f4f | Empty metrics: ['target_health', 'api_requests_total', 'api_request_rate', 'api_requests_by_verb', 'job_api_requests', 'api_error_rate', 'api_throttling_rate', 'api_p95_request_latency', 'api_inflight_requests', 'scheduler_pending_pods', 'scheduler_attempts_total', 'scheduler_attempt_rate', 'scheduler_p95_latency', 'scheduler_attempts_by_result', 'controller_workqueue_depth', 'controller_workqueue_adds', 'process_memory_bytes', 'process_cpu_seconds_total', 'process_cpu_usage', 'scrape_duration_seconds'] | Targets: 0
+E4 Trial 1 | Run: 4f96f8ca | Empty metrics: [] | Targets: 4
+E2 Trial 2 | Run: 72bab3da | Empty metrics: [] | Targets: 4
+E3 Trial 3 | Run: 746f89ad | Empty metrics: [] | Targets: 4
+E1 Trial 3 | Run: 9a2286ec | Empty metrics: [] | Targets: 4
+E4 Trial 2 | Run: 9c3f0fec | Empty metrics: [] | Targets: 4
+E3 Trial 1 | Run: ab2086ec | Empty metrics: [] | Targets: 4
+E3 Trial 2 | Run: af20b9da | Empty metrics: [] | Targets: 4
+E1 Trial 1 | Run: bce0d9dd | Empty metrics: ['target_health', 'api_requests_total', 'api_request_rate', 'api_requests_by_verb', 'job_api_requests', 'api_error_rate', 'api_throttling_rate', 'api_p95_request_latency', 'api_inflight_requests', 'scheduler_pending_pods', 'scheduler_attempts_total', 'scheduler_attempt_rate', 'scheduler_p95_latency', 'scheduler_attempts_by_result', 'controller_workqueue_depth', 'controller_workqueue_adds', 'process_memory_bytes', 'process_cpu_seconds_total', 'process_cpu_usage', 'scrape_duration_seconds'] | Targets: 0
+
+Output directory: /mnt/c/Users/warri/OneDrive/Documents/Kudeburst - kubernetes/results/cp5/prometheus

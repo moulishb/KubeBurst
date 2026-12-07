@@ -1,0 +1,2 @@
+{"event": "workload_started", "type": "training", "hostname": "kb-ab2086ec-training-015-vt62q", "timestamp": "2026-12-06T21:59:36.814595+00:00", "target_duration_seconds": 30.0}
+{"event": "workload_completed", "type": "training", "hostname": "kb-ab2086ec-training-015-vt62q", "pid": 1, "started_at": "2026-12-06T21:59:36.814595+00:00", "finished_at": "2026-12-06T22:00:08.719995+00:00", "wall_time_seconds": 30.0003, "cpu_time_seconds": 15.01, "iterations": 19194000, "iterations_per_second": 639793.85, "status": "success"}

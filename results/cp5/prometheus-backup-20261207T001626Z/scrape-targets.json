@@ -1,0 +1,106 @@
+{
+  "status": "success",
+  "data": {
+    "activeTargets": [
+      {
+        "discoveredLabels": {
+          "__address__": "kubernetes.default.svc:443",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "https",
+          "__scrape_interval__": "5s",
+          "__scrape_timeout__": "4s",
+          "job": "kube-apiserver"
+        },
+        "labels": {
+          "instance": "kubernetes.default.svc:443",
+          "job": "kube-apiserver"
+        },
+        "scrapePool": "kube-apiserver",
+        "scrapeUrl": "https://kubernetes.default.svc:443/metrics",
+        "globalUrl": "https://kubernetes.default.svc:443/metrics",
+        "lastError": "",
+        "lastScrape": "2026-12-07T00:12:08.527284754Z",
+        "lastScrapeDuration": 0.727896028,
+        "health": "up",
+        "scrapeInterval": "5s",
+        "scrapeTimeout": "4s"
+      },
+      {
+        "discoveredLabels": {
+          "__address__": "127.0.0.1:10257",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "https",
+          "__scrape_interval__": "5s",
+          "__scrape_timeout__": "4s",
+          "job": "kube-controller-manager"
+        },
+        "labels": {
+          "instance": "127.0.0.1:10257",
+          "job": "kube-controller-manager"
+        },
+        "scrapePool": "kube-controller-manager",
+        "scrapeUrl": "https://127.0.0.1:10257/metrics",
+        "globalUrl": "https://kubeburst-control-plane:10257/metrics",
+        "lastError": "",
+        "lastScrape": "2026-12-07T00:12:09.43829002Z",
+        "lastScrapeDuration": 0.078000478,
+        "health": "up",
+        "scrapeInterval": "5s",
+        "scrapeTimeout": "4s"
+      },
+      {
+        "discoveredLabels": {
+          "__address__": "127.0.0.1:10259",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "https",
+          "__scrape_interval__": "5s",
+          "__scrape_timeout__": "4s",
+          "job": "kube-scheduler"
+        },
+        "labels": {
+          "instance": "127.0.0.1:10259",
+          "job": "kube-scheduler"
+        },
+        "scrapePool": "kube-scheduler",
+        "scrapeUrl": "https://127.0.0.1:10259/metrics",
+        "globalUrl": "https://kubeburst-control-plane:10259/metrics",
+        "lastError": "",
+        "lastScrape": "2026-12-07T00:12:08.033605376Z",
+        "lastScrapeDuration": 0.037441307,
+        "health": "up",
+        "scrapeInterval": "5s",
+        "scrapeTimeout": "4s"
+      },
+      {
+        "discoveredLabels": {
+          "__address__": "localhost:9090",
+          "__metrics_path__": "/metrics",
+          "__scheme__": "http",
+          "__scrape_interval__": "5s",
+          "__scrape_timeout__": "4s",
+          "job": "prometheus"
+        },
+        "labels": {
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "scrapePool": "prometheus",
+        "scrapeUrl": "http://localhost:9090/metrics",
+        "globalUrl": "http://kubeburst-control-plane:9090/metrics",
+        "lastError": "",
+        "lastScrape": "2026-12-07T00:12:07.681331175Z",
+        "lastScrapeDuration": 0.039907378,
+        "health": "up",
+        "scrapeInterval": "5s",
+        "scrapeTimeout": "4s"
+      }
+    ],
+    "droppedTargets": [],
+    "droppedTargetCounts": {
+      "kube-apiserver": 0,
+      "kube-controller-manager": 0,
+      "kube-scheduler": 0,
+      "prometheus": 0
+    }
+  }
+}

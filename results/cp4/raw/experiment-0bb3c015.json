@@ -1,0 +1,222 @@
+{
+  "run_id": "0bb3c015",
+  "configuration": {
+    "count": 20,
+    "concurrency": 4,
+    "rate": 2.0,
+    "inference_ratio": 0.6,
+    "seed": 42,
+    "mode": "adaptive",
+    "mix": "exact",
+    "dry_run": false,
+    "admission": "split"
+  },
+  "workload_order": [
+    "training",
+    "inference",
+    "training",
+    "inference",
+    "inference",
+    "training",
+    "training",
+    "training",
+    "inference",
+    "training",
+    "training",
+    "inference",
+    "inference",
+    "inference",
+    "inference",
+    "training",
+    "inference",
+    "inference",
+    "inference",
+    "inference"
+  ],
+  "resource_budget": {
+    "cpu_requests_cores": 2.2,
+    "cpu_limits_cores": 6.4,
+    "memory_requests_mib": 896.0,
+    "memory_limits_mib": 1792.0
+  },
+  "available_memory_mib": 4969.20703125,
+  "started_at": "2026-12-06T22:16:05.305367+00:00",
+  "finished_at": "2026-12-06T22:16:15.381286+00:00",
+  "accepted": 20,
+  "submission_errors": 0,
+  "unsubmitted_jobs": 0,
+  "peak_api_concurrency": 2,
+  "adaptive_history": [
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 22.46,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 0.1,
+      "next_delay_seconds": 0.1,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 41.266,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 0.1,
+      "next_delay_seconds": 0.2,
+      "decision": "decrease"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 15.146,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 0.2,
+      "next_delay_seconds": 0.2,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 16.911,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 0.2,
+      "next_delay_seconds": 0.2,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 16.008,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 0.2,
+      "next_delay_seconds": 0.2,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 13.662,
+      "previous_window": 1,
+      "next_window": 2,
+      "previous_delay_seconds": 0.2,
+      "next_delay_seconds": 0.15000000000000002,
+      "decision": "increase"
+    },
+    {
+      "batch_size": 2,
+      "mean_api_latency_ms": 34.1125,
+      "previous_window": 2,
+      "next_window": 1,
+      "previous_delay_seconds": 0.15000000000000002,
+      "next_delay_seconds": 0.30000000000000004,
+      "decision": "decrease"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 23.844,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 0.30000000000000004,
+      "next_delay_seconds": 0.30000000000000004,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 22.01,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 0.30000000000000004,
+      "next_delay_seconds": 0.30000000000000004,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 16.986,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 0.30000000000000004,
+      "next_delay_seconds": 0.30000000000000004,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 34.683,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 0.30000000000000004,
+      "next_delay_seconds": 0.6000000000000001,
+      "decision": "decrease"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 29.857,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 0.6000000000000001,
+      "next_delay_seconds": 0.6000000000000001,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 50.909,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 0.6000000000000001,
+      "next_delay_seconds": 1.0,
+      "decision": "decrease"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 44.932,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 1.0,
+      "next_delay_seconds": 1.0,
+      "decision": "decrease"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 30.326,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 1.0,
+      "next_delay_seconds": 1.0,
+      "decision": "decrease"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 28.684,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 1.0,
+      "next_delay_seconds": 1.0,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 17.044,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 1.0,
+      "next_delay_seconds": 1.0,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 21.127,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 1.0,
+      "next_delay_seconds": 1.0,
+      "decision": "hold"
+    },
+    {
+      "batch_size": 1,
+      "mean_api_latency_ms": 22.698,
+      "previous_window": 1,
+      "next_window": 1,
+      "previous_delay_seconds": 1.0,
+      "next_delay_seconds": 1.0,
+      "decision": "hold"
+    }
+  ]
+}

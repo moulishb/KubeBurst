@@ -1,0 +1,2 @@
+{"event": "workload_started", "type": "inference", "hostname": "kb-2dcf40c9-inference-004-ntskd", "timestamp": "2026-12-06T22:13:57.167454+00:00", "target_duration_seconds": 3.0}
+{"event": "workload_completed", "type": "inference", "hostname": "kb-2dcf40c9-inference-004-ntskd", "pid": 1, "started_at": "2026-12-06T22:13:57.167454+00:00", "finished_at": "2026-12-06T22:14:00.167954+00:00", "wall_time_seconds": 3.0004, "cpu_time_seconds": 0.5991, "iterations": 339000, "iterations_per_second": 112984.28, "status": "success"}

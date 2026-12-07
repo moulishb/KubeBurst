@@ -1,0 +1,202 @@
+Validated E1 trial 2: 20/20 Jobs
+Validated E4 trial 3: 20/20 Jobs
+Validated E2 trial 3: 20/20 Jobs
+Validated E2 trial 1: 20/20 Jobs
+Validated E4 trial 1: 20/20 Jobs
+Validated E2 trial 2: 20/20 Jobs
+Validated E3 trial 3: 20/20 Jobs
+Validated E1 trial 3: 20/20 Jobs
+Validated E4 trial 2: 20/20 Jobs
+Validated E3 trial 1: 20/20 Jobs
+Validated E3 trial 2: 20/20 Jobs
+Validated E1 trial 1: 20/20 Jobs
+
+=== FINAL COMPARATIVE RESULTS ===
+{
+  "experiment": "E1",
+  "workload_type": "all",
+  "jobs": 60,
+  "mean_api_latency_ms": 46.257,
+  "p95_api_latency_ms": 60.683,
+  "mean_client_wait_ms": 92.489,
+  "mean_admission_wait_ms": 0.0,
+  "mean_container_startup_ms": 4083.333,
+  "mean_submission_to_completion_ms": 23404.581,
+  "mean_total_latency_ms": 23497.07,
+  "p95_total_latency_ms": 41056.238,
+  "max_total_latency_ms": 41056.244,
+  "mean_iterations_per_second": 219693.26
+}
+{
+  "experiment": "E1",
+  "workload_type": "inference",
+  "jobs": 36,
+  "mean_api_latency_ms": 46.887,
+  "p95_api_latency_ms": 60.683,
+  "mean_client_wait_ms": 112.718,
+  "mean_admission_wait_ms": 0.0,
+  "mean_container_startup_ms": 4277.778,
+  "mean_submission_to_completion_ms": 12895.465,
+  "mean_total_latency_ms": 13008.182,
+  "p95_total_latency_ms": 14056.249,
+  "max_total_latency_ms": 14056.253,
+  "mean_iterations_per_second": 124276.227
+}
+{
+  "experiment": "E1",
+  "workload_type": "training",
+  "jobs": 24,
+  "mean_api_latency_ms": 45.31,
+  "p95_api_latency_ms": 62.226,
+  "mean_client_wait_ms": 62.147,
+  "mean_admission_wait_ms": 0.0,
+  "mean_container_startup_ms": 3791.667,
+  "mean_submission_to_completion_ms": 39168.256,
+  "mean_total_latency_ms": 39230.403,
+  "p95_total_latency_ms": 41056.242,
+  "max_total_latency_ms": 41056.244,
+  "mean_iterations_per_second": 362818.809
+}
+{
+  "experiment": "E2",
+  "workload_type": "all",
+  "jobs": 60,
+  "mean_api_latency_ms": 78.275,
+  "p95_api_latency_ms": 187.487,
+  "mean_client_wait_ms": 135.919,
+  "mean_admission_wait_ms": 23833.333,
+  "mean_container_startup_ms": 2866.667,
+  "mean_submission_to_completion_ms": 46188.031,
+  "mean_total_latency_ms": 46323.95,
+  "p95_total_latency_ms": 85478.631,
+  "max_total_latency_ms": 86390.369,
+  "mean_iterations_per_second": 242233.795
+}
+{
+  "experiment": "E2",
+  "workload_type": "inference",
+  "jobs": 36,
+  "mean_api_latency_ms": 82.608,
+  "p95_api_latency_ms": 215.446,
+  "mean_client_wait_ms": 173.649,
+  "mean_admission_wait_ms": 26944.444,
+  "mean_container_startup_ms": 3138.889,
+  "mean_submission_to_completion_ms": 38805.858,
+  "mean_total_latency_ms": 38979.507,
+  "p95_total_latency_ms": 71390.364,
+  "max_total_latency_ms": 71390.37,
+  "mean_iterations_per_second": 118942.095
+}
+{
+  "experiment": "E2",
+  "workload_type": "training",
+  "jobs": 24,
+  "mean_api_latency_ms": 71.775,
+  "p95_api_latency_ms": 180.812,
+  "mean_client_wait_ms": 79.324,
+  "mean_admission_wait_ms": 19166.667,
+  "mean_container_startup_ms": 2458.333,
+  "mean_submission_to_completion_ms": 57261.29,
+  "mean_total_latency_ms": 57340.614,
+  "p95_total_latency_ms": 86390.364,
+  "max_total_latency_ms": 86390.369,
+  "mean_iterations_per_second": 427171.345
+}
+{
+  "experiment": "E3",
+  "workload_type": "all",
+  "jobs": 60,
+  "mean_api_latency_ms": 59.867,
+  "p95_api_latency_ms": 132.547,
+  "mean_client_wait_ms": 105.861,
+  "mean_admission_wait_ms": 16516.667,
+  "mean_container_startup_ms": 2583.333,
+  "mean_submission_to_completion_ms": 38549.029,
+  "mean_total_latency_ms": 38654.89,
+  "p95_total_latency_ms": 113837.192,
+  "max_total_latency_ms": 115154.558,
+  "mean_iterations_per_second": 283969.078
+}
+{
+  "experiment": "E3",
+  "workload_type": "inference",
+  "jobs": 36,
+  "mean_api_latency_ms": 65.017,
+  "p95_api_latency_ms": 142.182,
+  "mean_client_wait_ms": 131.881,
+  "mean_admission_wait_ms": 4583.333,
+  "mean_container_startup_ms": 3222.222,
+  "mean_submission_to_completion_ms": 16611.896,
+  "mean_total_latency_ms": 16743.777,
+  "p95_total_latency_ms": 28154.561,
+  "max_total_latency_ms": 28154.57,
+  "mean_iterations_per_second": 118105.199
+}
+{
+  "experiment": "E3",
+  "workload_type": "training",
+  "jobs": 24,
+  "mean_api_latency_ms": 52.143,
+  "p95_api_latency_ms": 84.879,
+  "mean_client_wait_ms": 66.832,
+  "mean_admission_wait_ms": 34416.667,
+  "mean_container_startup_ms": 1625.0,
+  "mean_submission_to_completion_ms": 71454.729,
+  "mean_total_latency_ms": 71521.56,
+  "p95_total_latency_ms": 115154.548,
+  "max_total_latency_ms": 115154.558,
+  "mean_iterations_per_second": 532764.898
+}
+{
+  "experiment": "E4",
+  "workload_type": "all",
+  "jobs": 60,
+  "mean_api_latency_ms": 30.251,
+  "p95_api_latency_ms": 56.052,
+  "mean_client_wait_ms": 4714.701,
+  "mean_admission_wait_ms": 13050.0,
+  "mean_container_startup_ms": 1750.0,
+  "mean_submission_to_completion_ms": 33996.629,
+  "mean_total_latency_ms": 38711.331,
+  "p95_total_latency_ms": 112685.079,
+  "max_total_latency_ms": 115369.39,
+  "mean_iterations_per_second": 281218.713
+}
+{
+  "experiment": "E4",
+  "workload_type": "inference",
+  "jobs": 36,
+  "mean_api_latency_ms": 28.272,
+  "p95_api_latency_ms": 50.909,
+  "mean_client_wait_ms": 6066.088,
+  "mean_admission_wait_ms": 805.556,
+  "mean_container_startup_ms": 2194.444,
+  "mean_submission_to_completion_ms": 11508.888,
+  "mean_total_latency_ms": 17574.977,
+  "p95_total_latency_ms": 25434.285,
+  "max_total_latency_ms": 26434.279,
+  "mean_iterations_per_second": 120824.198
+}
+{
+  "experiment": "E4",
+  "workload_type": "training",
+  "jobs": 24,
+  "mean_api_latency_ms": 33.22,
+  "p95_api_latency_ms": 73.926,
+  "mean_client_wait_ms": 2687.621,
+  "mean_admission_wait_ms": 31416.667,
+  "mean_container_startup_ms": 1083.333,
+  "mean_submission_to_completion_ms": 67728.24,
+  "mean_total_latency_ms": 70415.861,
+  "p95_total_latency_ms": 113434.28,
+  "max_total_latency_ms": 115369.39,
+  "mean_iterations_per_second": 521810.486
+}
+
+Validated experiments: 12
+Validated workloads: 240
+
+Output files:
+comparative-workloads.csv
+comparative-runs.csv
+comparative-summary.csv

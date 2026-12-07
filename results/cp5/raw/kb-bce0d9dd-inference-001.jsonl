@@ -1,0 +1,2 @@
+{"event": "workload_started", "type": "inference", "hostname": "kb-bce0d9dd-inference-001-zzkrs", "timestamp": "2026-12-06T21:03:17.133850+00:00", "target_duration_seconds": 3.0}
+{"event": "workload_completed", "type": "inference", "hostname": "kb-bce0d9dd-inference-001-zzkrs", "pid": 1, "started_at": "2026-12-06T21:03:17.133850+00:00", "finished_at": "2026-12-06T21:03:21.910140+00:00", "wall_time_seconds": 3.0493, "cpu_time_seconds": 0.6101, "iterations": 460000, "iterations_per_second": 150854.81, "status": "success"}

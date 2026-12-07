@@ -1,0 +1,252 @@
+{
+  "run_id": "37bf0f4f",
+  "experiment": "E2",
+  "trial": 1,
+  "actual_start": "2026-12-06T21:55:47.600395+00:00",
+  "actual_end": "2026-12-06T21:57:15+00:00",
+  "query_start": "2026-12-06T21:55:17.600395+00:00",
+  "query_end": "2026-12-06T21:57:45+00:00",
+  "step_seconds": 5,
+  "metrics": {
+    "target_health": {
+      "query": "up",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "api_requests_total": {
+      "query": "sum(apiserver_request_total)",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "api_request_rate": {
+      "query": "sum(rate(apiserver_request_total[1m]))",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "api_requests_by_verb": {
+      "query": "sum by (verb) (apiserver_request_total)",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "job_api_requests": {
+      "query": "sum by (verb) (apiserver_request_total{resource=\"jobs\"})",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "api_error_rate": {
+      "query": "sum(rate(apiserver_request_total{code=~\"5..\"}[1m]))",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "api_throttling_rate": {
+      "query": "sum(rate(apiserver_request_total{code=\"429\"}[1m]))",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "api_p95_request_latency": {
+      "query": "histogram_quantile(0.95, sum by (le) (rate(apiserver_request_duration_seconds_bucket[1m])))",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "api_inflight_requests": {
+      "query": "sum by (request_kind) (apiserver_current_inflight_requests)",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "scheduler_pending_pods": {
+      "query": "sum by (queue) (scheduler_pending_pods)",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "scheduler_attempts_total": {
+      "query": "sum(scheduler_scheduling_attempt_duration_seconds_count)",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "scheduler_attempt_rate": {
+      "query": "sum(rate(scheduler_scheduling_attempt_duration_seconds_count[1m]))",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "scheduler_p95_latency": {
+      "query": "histogram_quantile(0.95, sum by (le) (rate(scheduler_scheduling_attempt_duration_seconds_bucket[1m])))",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "scheduler_attempts_by_result": {
+      "query": "sum by (result) (scheduler_schedule_attempts_total)",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "controller_workqueue_depth": {
+      "query": "workqueue_depth{job=\"kube-controller-manager\"}",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "controller_workqueue_adds": {
+      "query": "workqueue_adds_total{job=\"kube-controller-manager\"}",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "process_memory_bytes": {
+      "query": "process_resident_memory_bytes",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "process_cpu_seconds_total": {
+      "query": "process_cpu_seconds_total",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "process_cpu_usage": {
+      "query": "rate(process_cpu_seconds_total[1m])",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    },
+    "scrape_duration_seconds": {
+      "query": "scrape_duration_seconds",
+      "series_count": 0,
+      "sample_count": 0,
+      "response": {
+        "status": "success",
+        "data": {
+          "resultType": "matrix",
+          "result": []
+        }
+      }
+    }
+  }
+}

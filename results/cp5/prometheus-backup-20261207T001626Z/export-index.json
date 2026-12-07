@@ -1,0 +1,540 @@
+[
+  {
+    "experiment": "E1",
+    "trial": 2,
+    "run_id": "088da401",
+    "file": "metrics-088da401.json",
+    "empty_metrics": [
+      "controller_workqueue_depth",
+      "controller_workqueue_adds"
+    ],
+    "target_coverage": [
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10257",
+          "job": "kube-controller-manager"
+        },
+        "samples_during_run": 9,
+        "healthy_samples": 9
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10259",
+          "job": "kube-scheduler"
+        },
+        "samples_during_run": 9,
+        "healthy_samples": 9
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "kubernetes.default.svc:443",
+          "job": "kube-apiserver"
+        },
+        "samples_during_run": 9,
+        "healthy_samples": 9
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "samples_during_run": 9,
+        "healthy_samples": 9
+      }
+    ]
+  },
+  {
+    "experiment": "E4",
+    "trial": 3,
+    "run_id": "0bb3c015",
+    "file": "metrics-0bb3c015.json",
+    "empty_metrics": [
+      "controller_workqueue_depth",
+      "controller_workqueue_adds"
+    ],
+    "target_coverage": [
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10257",
+          "job": "kube-controller-manager"
+        },
+        "samples_during_run": 22,
+        "healthy_samples": 22
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10259",
+          "job": "kube-scheduler"
+        },
+        "samples_during_run": 22,
+        "healthy_samples": 22
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "kubernetes.default.svc:443",
+          "job": "kube-apiserver"
+        },
+        "samples_during_run": 22,
+        "healthy_samples": 22
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "samples_during_run": 22,
+        "healthy_samples": 22
+      }
+    ]
+  },
+  {
+    "experiment": "E2",
+    "trial": 3,
+    "run_id": "2dcf40c9",
+    "file": "metrics-2dcf40c9.json",
+    "empty_metrics": [
+      "controller_workqueue_depth",
+      "controller_workqueue_adds"
+    ],
+    "target_coverage": [
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10257",
+          "job": "kube-controller-manager"
+        },
+        "samples_during_run": 15,
+        "healthy_samples": 15
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10259",
+          "job": "kube-scheduler"
+        },
+        "samples_during_run": 15,
+        "healthy_samples": 15
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "kubernetes.default.svc:443",
+          "job": "kube-apiserver"
+        },
+        "samples_during_run": 15,
+        "healthy_samples": 15
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "samples_during_run": 15,
+        "healthy_samples": 15
+      }
+    ]
+  },
+  {
+    "experiment": "E2",
+    "trial": 1,
+    "run_id": "37bf0f4f",
+    "file": "metrics-37bf0f4f.json",
+    "empty_metrics": [
+      "target_health",
+      "api_requests_total",
+      "api_request_rate",
+      "api_requests_by_verb",
+      "job_api_requests",
+      "api_error_rate",
+      "api_throttling_rate",
+      "api_p95_request_latency",
+      "api_inflight_requests",
+      "scheduler_pending_pods",
+      "scheduler_attempts_total",
+      "scheduler_attempt_rate",
+      "scheduler_p95_latency",
+      "scheduler_attempts_by_result",
+      "controller_workqueue_depth",
+      "controller_workqueue_adds",
+      "process_memory_bytes",
+      "process_cpu_seconds_total",
+      "process_cpu_usage",
+      "scrape_duration_seconds"
+    ],
+    "target_coverage": []
+  },
+  {
+    "experiment": "E4",
+    "trial": 1,
+    "run_id": "4f96f8ca",
+    "file": "metrics-4f96f8ca.json",
+    "empty_metrics": [
+      "controller_workqueue_depth",
+      "controller_workqueue_adds"
+    ],
+    "target_coverage": [
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10257",
+          "job": "kube-controller-manager"
+        },
+        "samples_during_run": 24,
+        "healthy_samples": 24
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10259",
+          "job": "kube-scheduler"
+        },
+        "samples_during_run": 24,
+        "healthy_samples": 24
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "kubernetes.default.svc:443",
+          "job": "kube-apiserver"
+        },
+        "samples_during_run": 24,
+        "healthy_samples": 24
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "samples_during_run": 24,
+        "healthy_samples": 24
+      }
+    ]
+  },
+  {
+    "experiment": "E2",
+    "trial": 2,
+    "run_id": "72bab3da",
+    "file": "metrics-72bab3da.json",
+    "empty_metrics": [
+      "controller_workqueue_depth",
+      "controller_workqueue_adds"
+    ],
+    "target_coverage": [
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10257",
+          "job": "kube-controller-manager"
+        },
+        "samples_during_run": 17,
+        "healthy_samples": 17
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10259",
+          "job": "kube-scheduler"
+        },
+        "samples_during_run": 17,
+        "healthy_samples": 17
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "kubernetes.default.svc:443",
+          "job": "kube-apiserver"
+        },
+        "samples_during_run": 17,
+        "healthy_samples": 17
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "samples_during_run": 17,
+        "healthy_samples": 17
+      }
+    ]
+  },
+  {
+    "experiment": "E3",
+    "trial": 3,
+    "run_id": "746f89ad",
+    "file": "metrics-746f89ad.json",
+    "empty_metrics": [
+      "controller_workqueue_depth",
+      "controller_workqueue_adds"
+    ],
+    "target_coverage": [
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10257",
+          "job": "kube-controller-manager"
+        },
+        "samples_during_run": 23,
+        "healthy_samples": 23
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10259",
+          "job": "kube-scheduler"
+        },
+        "samples_during_run": 23,
+        "healthy_samples": 23
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "kubernetes.default.svc:443",
+          "job": "kube-apiserver"
+        },
+        "samples_during_run": 23,
+        "healthy_samples": 23
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "samples_during_run": 23,
+        "healthy_samples": 23
+      }
+    ]
+  },
+  {
+    "experiment": "E1",
+    "trial": 3,
+    "run_id": "9a2286ec",
+    "file": "metrics-9a2286ec.json",
+    "empty_metrics": [
+      "controller_workqueue_depth",
+      "controller_workqueue_adds"
+    ],
+    "target_coverage": [
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10257",
+          "job": "kube-controller-manager"
+        },
+        "samples_during_run": 8,
+        "healthy_samples": 8
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10259",
+          "job": "kube-scheduler"
+        },
+        "samples_during_run": 8,
+        "healthy_samples": 8
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "kubernetes.default.svc:443",
+          "job": "kube-apiserver"
+        },
+        "samples_during_run": 8,
+        "healthy_samples": 8
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "samples_during_run": 8,
+        "healthy_samples": 8
+      }
+    ]
+  },
+  {
+    "experiment": "E4",
+    "trial": 2,
+    "run_id": "9c3f0fec",
+    "file": "metrics-9c3f0fec.json",
+    "empty_metrics": [
+      "controller_workqueue_depth",
+      "controller_workqueue_adds"
+    ],
+    "target_coverage": [
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10257",
+          "job": "kube-controller-manager"
+        },
+        "samples_during_run": 22,
+        "healthy_samples": 22
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10259",
+          "job": "kube-scheduler"
+        },
+        "samples_during_run": 22,
+        "healthy_samples": 22
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "kubernetes.default.svc:443",
+          "job": "kube-apiserver"
+        },
+        "samples_during_run": 22,
+        "healthy_samples": 22
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "samples_during_run": 22,
+        "healthy_samples": 22
+      }
+    ]
+  },
+  {
+    "experiment": "E3",
+    "trial": 1,
+    "run_id": "ab2086ec",
+    "file": "metrics-ab2086ec.json",
+    "empty_metrics": [
+      "controller_workqueue_depth",
+      "controller_workqueue_adds"
+    ],
+    "target_coverage": [
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10257",
+          "job": "kube-controller-manager"
+        },
+        "samples_during_run": 3,
+        "healthy_samples": 3
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10259",
+          "job": "kube-scheduler"
+        },
+        "samples_during_run": 2,
+        "healthy_samples": 2
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "kubernetes.default.svc:443",
+          "job": "kube-apiserver"
+        },
+        "samples_during_run": 2,
+        "healthy_samples": 2
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "samples_during_run": 2,
+        "healthy_samples": 2
+      }
+    ]
+  },
+  {
+    "experiment": "E3",
+    "trial": 2,
+    "run_id": "af20b9da",
+    "file": "metrics-af20b9da.json",
+    "empty_metrics": [
+      "controller_workqueue_depth",
+      "controller_workqueue_adds"
+    ],
+    "target_coverage": [
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10257",
+          "job": "kube-controller-manager"
+        },
+        "samples_during_run": 22,
+        "healthy_samples": 22
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "127.0.0.1:10259",
+          "job": "kube-scheduler"
+        },
+        "samples_during_run": 22,
+        "healthy_samples": 22
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "kubernetes.default.svc:443",
+          "job": "kube-apiserver"
+        },
+        "samples_during_run": 22,
+        "healthy_samples": 22
+      },
+      {
+        "target": {
+          "__name__": "up",
+          "instance": "localhost:9090",
+          "job": "prometheus"
+        },
+        "samples_during_run": 22,
+        "healthy_samples": 22
+      }
+    ]
+  },
+  {
+    "experiment": "E1",
+    "trial": 1,
+    "run_id": "bce0d9dd",
+    "file": "metrics-bce0d9dd.json",
+    "empty_metrics": [
+      "target_health",
+      "api_requests_total",
+      "api_request_rate",
+      "api_requests_by_verb",
+      "job_api_requests",
+      "api_error_rate",
+      "api_throttling_rate",
+      "api_p95_request_latency",
+      "api_inflight_requests",
+      "scheduler_pending_pods",
+      "scheduler_attempts_total",
+      "scheduler_attempt_rate",
+      "scheduler_p95_latency",
+      "scheduler_attempts_by_result",
+      "controller_workqueue_depth",
+      "controller_workqueue_adds",
+      "process_memory_bytes",
+      "process_cpu_seconds_total",
+      "process_cpu_usage",
+      "scrape_duration_seconds"
+    ],
+    "target_coverage": []
+  }
+]
