@@ -2,7 +2,7 @@
 
 An experimental evaluation of quota-based admission, workload differentiation and adaptive submission control
 
-**Indreswar Balaji | December 2026 | Version 1.0**
+**Moulishwaran | December 2026 | Version 1.0**
 
 Independent systems engineering research — not peer reviewed.
 
