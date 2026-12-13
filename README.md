@@ -162,8 +162,8 @@ Reproducing live experiments additionally requires the configured kind cluster, 
 
 ## Research documentation
 
-- [Full technical research report](docs/research/technical-report.md)
-- [Download Word research report](docs/research/KubeBurst-Research-Report.docx)
+- [Full technical research report](docs/technical-report.md)
+- [Download Word research report](docs/KubeBurst-Research-Report.docx)
 - [Publication figures](docs/research/figures/)
 - [Baseline experimental results](results/cp4/)
 - [Comparative experimental results](results/cp5/comparative-summary.csv)
